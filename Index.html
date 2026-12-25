@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>بنك الاختبارات</title>
+<meta name="claude:search" content="بنك أسئلة تفاعلي بالعربية لرياضيات الصف الأول الثانوي. يختار الطالب الفصل والدرس ويتدرب سؤالًا سؤالًا مع الشرح، ويُحفظ تقدمه في المتصفح. Exam Bank.">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef3f6;--card:#fff;--ink:#15303f;--mute:#5a7282;--line:#d3dfe6;--acc:#0b6e8a;--on:#fff;--ok:#1f7a4d;--no:#b3403a;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1d26;--card:#172a36;--ink:#e6eff4;--mute:#9bb2c0;--line:#2b4352;--acc:#5cc3dc;--on:#08222c;--ok:#6fd3a1;--no:#f08c85;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1d26;--card:#172a36;--ink:#e6eff4;--mute:#9bb2c0;--line:#2b4352;--acc:#5cc3dc;--on:#08222c;--ok:#6fd3a1;--no:#f08c85;color-scheme:dark}
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 'Readex Pro',Tahoma,sans-serif}
+main{max-width:720px;margin:auto;padding:16px}header{display:flex;justify-content:space-between;align-items:center}
+h1{font-size:1.5rem;margin:0}h2{font-size:1.15rem}
+button,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;cursor:pointer}
+.go{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.ch{display:block;width:100%;text-align:right}small{color:var(--mute);display:block}
+.opt{display:block;width:100%;text-align:right;margin:8px 0}.ok{border:2px solid var(--ok)}.no{border:2px solid var(--no)}
+progress{width:100%;accent-color:var(--acc)}
+</style><link rel="stylesheet" href="ui.css"></head><body><main>
+<header><h1>📐 بنك الاختبارات</h1><button id="t" aria-label="الوضع الليلي">🌓</button></header>
+<div id="app"></div></main>
+<script type="application/json" id="data">
+{"chapters":[
+{"name":"التبرير والبرهان","lessons":["التبرير الاستقرائي والتخمين","المنطق","العبارات الشرطية","التبرير الاستنتاجي","المسلمات والبراهين الحرة","البرهان الجبري","إثبات علاقات بين القطع المستقيمة","إثبات علاقات بين الزوايا"]},
+{"name":"التوازي والتعامد","lessons":["المستقيمان والقاطع","الزوايا والمستقيمات المتوازية","إثبات توازي مستقيمين","ميل المستقيم","صيغ معادلة المستقيم","الأعمدة والمسافة"]},
+{"name":"المثلثات المتطابقة","lessons":["تصنيف المثلثات","زوايا المثلثات","المثلثات المتطابقة","إثبات التطابق SSS و SAS","إثبات التطابق ASA و AAS","المثلثات المتطابقة الضلعين والأضلاع","المثلثات والبرهان الإحداثي"]},
+{"name":"العلاقات في المثلث","lessons":["المنصفات في المثلث","القطع المتوسطة والارتفاعات","المتباينات في المثلث","البرهان غير المباشر","متباينة المثلث","المتباينات في مثلثين"]}
+],
+"questions":[
+[0,0,1,"ما الحد التالي: 2، 6، 18، 54، …؟",["162","108","72","216"],"كل حد يساوي السابق مضروبًا في 3، فيكون 54×3 = 162."],
+[0,0,2,"ما الحد التالي: 1، 4، 9، 16، …؟",["25","20","23","32"],"الحدود مربعات الأعداد 1، 2، 3، 4 فالتالي 5² = 25."],
+[0,0,3,"أي قيمة مثال مضاد للتخمين «n² ≥ n لكل عدد حقيقي n»؟",["0.5","1","0","−2"],"(0.5)² = 0.25 وهو أصغر من 0.5."],
+[0,1,1,"إذا كانت p صائبة و q خاطئة، فأي عبارة صائبة؟",["p ∨ q","p ∧ q","~p","~p ∧ q"],"عبارة الفصل «أو» تصيب إذا صابت إحدى العبارتين."],
+[0,1,2,"متى تكون p ∧ q صائبة؟",["إذا كانتا صائبتين","إذا صابت إحداهما","إذا كانتا خاطئتين","دائمًا"],"عبارة الوصل «و» تشترط صواب العبارتين."],
+[0,2,1,"ما عكس العبارة p → q؟",["q → p","~p → ~q","~q → ~p","p → ~q"],"العكس يبدّل الفرض والنتيجة."],
+[0,2,2,"أي عبارة تكافئ p → q منطقيًا؟",["~q → ~p","q → p","~p → ~q","q → ~p"],"المعاكس الإيجابي له نفس قيمة صواب العبارة الأصلية."],
+[0,2,3,"متى تكون p → q خاطئة؟",["p صائبة و q خاطئة","p خاطئة و q صائبة","كلتاهما خاطئة","كلتاهما صائبة"],"الشرطية تخطئ فقط عندما يتحقق الفرض ولا تتحقق النتيجة."],
+[0,3,2,"من p → q و q → r نستنتج p → r. ما اسم هذا القانون؟",["القياس المنطقي","الفصل المنطقي","المعاكس","التبرير الاستقرائي"],"قانون القياس المنطقي يربط عبارتين شرطيتين."],
+[0,3,1,"إذا كانت الزاوية قائمة فقياسها 90°. الزاوية A قائمة. ما الاستنتاج؟",["m∠A = 90°","m∠A < 90°","∠A حادة","لا استنتاج"],"قانون الفصل المنطقي: تحقق الفرض فتتحقق النتيجة."],
+[0,4,1,"كم مستقيمًا يمر بنقطتين مختلفتين؟",["واحد فقط","اثنان","عدد لا نهائي","لا يوجد"],"مسلمة: أي نقطتين يمر بهما مستقيم واحد فقط."],
+[0,4,2,"إذا تقاطع مستويان مختلفان، فإن تقاطعهما:",["مستقيم","نقطة","مستوى","قطعة مستقيمة"],"مسلمة تقاطع المستويين."],
+[0,5,1,"ما حل المعادلة 3x − 7 = 11؟",["6","4/3","18","−6"],"نضيف 7: 3x = 18، ثم نقسم على 3: x = 6."],
+[0,5,2,"إذا كان a = b و b = c فإن a = c. ما الخاصية؟",["التعدي","التماثل","الانعكاس","التوزيع"],"خاصية التعدي للمساواة."],
+[0,5,3,"ما حل 2(x + 3) = 5x − 9؟",["5","1","4","−5"],"2x + 6 = 5x − 9، إذن 15 = 3x، و x = 5."],
+[0,6,1,"B بين A و C، و AB = 5 و BC = 8. كم AC؟",["13","3","40","6.5"],"مسلمة جمع القطع: AC = AB + BC."],
+[0,6,3,"B بين A و C، و AB = 2x، و BC = x + 4، و AC = 19. كم AB؟",["10","5","9","15"],"2x + x + 4 = 19، إذن x = 5 و AB = 10."],
+[0,7,1,"زاويتان متكاملتان، قياس إحداهما 65°. كم الأخرى؟",["115°","25°","65°","295°"],"مجموع المتكاملتين 180°."],
+[0,7,2,"زاويتان متقابلتان بالرأس: 3x + 10 و 5x − 30. كم x؟",["20","25","10","40"],"المتقابلتان بالرأس متطابقتان: 3x + 10 = 5x − 30، إذن x = 20."],
+[0,7,3,"زاويتان متتامتان، إحداهما أربعة أمثال الأخرى. كم الصغرى؟",["18°","36°","22.5°","72°"],"x + 4x = 90، إذن x = 18°."],
+[0,0,1,"ما الحد التالي: 20، 17، 14، 11، …؟",["8","9","7","14"],"ننقص 3 كل مرة."],
+[0,0,2,"ما الحد التالي: 2، 3، 5، 8، 12، …؟",["17","16","18","20"],"الفروق 1، 2، 3، 4 ثم 5."],
+[0,0,3,"مجموع أي عددين فرديين هو دائمًا:",["عدد زوجي","عدد فردي","عدد أولي","مربع كامل"],"(2m+1)+(2n+1) = 2(m+n+1)."],
+[0,1,1,"إذا كانت p صائبة، فما قيمة ~p؟",["خاطئة","صائبة","لا يمكن تحديدها","صائبة وخاطئة"],"النفي يعكس قيمة الصواب."],
+[0,1,2,"أي عبارة مركبة صائبة؟",["5 عدد فردي أو 4 عدد أولي","5 عدد زوجي و 4 عدد زوجي","3 > 7 أو 2 > 9","6 عدد أولي و 2 عدد أولي"],"يكفي في «أو» صواب إحدى العبارتين."],
+[0,1,3,"كم صفًا في جدول الصواب لثلاث عبارات p و q و r؟",["8","6","3","9"],"عدد الصفوف 2³ = 8."],
+[0,2,1,"ما الفرض في: إذا كان العدد يقبل القسمة على 4 فهو زوجي؟",["العدد يقبل القسمة على 4","العدد زوجي","العدد فردي","العدد يقبل القسمة على 2"],"الفرض هو ما يلي «إذا»."],
+[0,2,2,"ما المعكوس للعبارة p → q؟",["~p → ~q","q → p","~q → ~p","p → ~q"],"المعكوس ينفي الفرض والنتيجة دون تبديل."],
+[0,3,2,"إذا ذاكر خالد ينجح. خالد نجح. ماذا نستنتج منطقيًا؟",["لا استنتاج مؤكد","خالد ذاكر","خالد لم يذاكر","كل ناجح ذاكر"],"تحقق النتيجة لا يضمن تحقق الفرض."],
+[0,3,3,"من: كل مربع مستطيل، وكل مستطيل متوازي أضلاع. نستنتج:",["كل مربع متوازي أضلاع","كل متوازي أضلاع مربع","كل مستطيل مربع","لا استنتاج"],"قانون القياس المنطقي."],
+[0,4,2,"ما أقل عدد من النقاط غير المستقيمة التي تحدد مستوى واحدًا؟",["3","2","4","1"],"أي ثلاث نقاط ليست على استقامة واحدة يمر بها مستوى واحد."],
+[0,4,3,"M منتصف AB. أي نتيجة صحيحة؟",["AM ≅ MB","AM = AB","MB = 2AB","AB ≅ AM"],"نظرية نقطة المنتصف."],
+[0,5,1,"من x + 5 = 12 نحصل على x = 7. ما الخاصية؟",["الطرح للمساواة","الضرب للمساواة","التعدي","الانعكاس"],"طرحنا 5 من الطرفين."],
+[0,5,2,"ما حل x/4 + 3 = 8؟",["20","44","5/4","11"],"x/4 = 5 ثم x = 20."],
+[0,6,2,"إذا كانت AB ≅ CD و CD ≅ EF فإن AB ≅ EF. ما الخاصية؟",["التعدي للتطابق","التماثل للتطابق","الانعكاس للتطابق","جمع القطع"],"خاصية التعدي."],
+[0,6,3,"M منتصف AB، و AM = 3x − 2، و MB = x + 8. كم AB؟",["26","13","5","10"],"3x−2 = x+8 فيكون x = 5 و AM = 13 و AB = 26."],
+[0,7,2,"زاويتان متجاورتان على مستقيم: 2x و 3x + 30. كم x؟",["30","12","36","60"],"5x + 30 = 180 فيكون x = 30."],
+[0,7,3,"زاوية تزيد على مكملتها بمقدار 40°. كم قياسها؟",["110°","70°","140°","65°"],"x − (180 − x) = 40 فيكون x = 110°."],
+[1,0,1,"المستقيمان المتخالفان هما مستقيمان:",["لا يتقاطعان ولا يقعان في مستوى واحد","متوازيان في مستوى واحد","متقاطعان","متعامدان"],"المتخالفان غير متقاطعين وغير مستويين."],
+[1,0,1,"الزاويتان المتبادلتان داخليًا تقعان:",["بين المستقيمين وفي جهتين مختلفتين من القاطع","خارج المستقيمين وفي جهة واحدة","بين المستقيمين وفي جهة واحدة","عند رأس واحد"],"«داخليًا» أي بين المستقيمين، و«متبادلتان» أي على جهتي القاطع."],
+[1,0,2,"في مكعب، كم حرفًا يخالف حرفًا معينًا؟",["4","3","2","8"],"من 11 حرفًا آخر: 3 توازيه و4 تقطعه، فيبقى 4 مخالفة."],
+[1,0,3,"قاطع يقطع مستقيمين. كم زوجًا من الزوايا المتناظرة ينتج؟",["4","2","8","6"],"لكل موقع من المواقع الأربعة زوج متناظر."],
+[1,1,1,"مستقيمان متوازيان وقاطع، إحدى زاويتين متناظرتين 72°. كم الأخرى؟",["72°","108°","18°","144°"],"المتناظرتان متطابقتان مع التوازي."],
+[1,1,2,"مع التوازي: زاويتان داخليتان متحالفتان إحداهما 65°. كم الأخرى؟",["115°","65°","25°","130°"],"المتحالفتان متكاملتان."],
+[1,1,2,"مع التوازي: متبادلتان داخليًا 4x − 5 و 3x + 20. كم x؟",["25","15","5","95"],"4x − 5 = 3x + 20 فيكون x = 25."],
+[1,1,3,"مع التوازي: متحالفتان 2x + 10 و 3x + 20. كم الصغرى؟",["70°","110°","30°","50°"],"5x + 30 = 180، x = 30، فالزاويتان 70° و110°."],
+[1,2,1,"قاطع يصنع زاويتين متناظرتين متطابقتين. ماذا نستنتج؟",["المستقيمان متوازيان","المستقيمان متعامدان","المستقيمان متخالفان","القاطع عمودي"],"عكس مسلمة الزاويتين المتناظرتين."],
+[1,2,2,"متحالفتان 120° و y°. ما قيمة y ليتوازى المستقيمان؟",["60","120","90","30"],"يلزم أن تكونا متكاملتين."],
+[1,2,2,"متبادلتان خارجيًا 5x و 80°. ما قيمة x ليتوازى المستقيمان؟",["16","20","80","10"],"5x = 80 فيكون x = 16."],
+[1,2,3,"في مستوى واحد: a ⟂ t و b ⟂ t. فإن:",["a ∥ b","a ⟂ b","a يقطع b","a ∥ t"],"العمودان على مستقيم واحد في المستوى متوازيان."],
+[1,3,1,"ما ميل المستقيم المار بـ (1, 2) و (3, 8)؟",["3","1/3","−3","5"],"(8−2)/(3−1) = 3."],
+[1,3,1,"ما ميل المستقيم الأفقي؟",["0","1","غير معرف","−1"],"لا يتغير y فالبسط صفر."],
+[1,3,2,"ما ميل العمودي على مستقيم ميله 2/5؟",["−5/2","5/2","−2/5","2/5"],"حاصل ضرب ميلي المتعامدين −1."],
+[1,3,3,"المستقيم المار بـ (2, k) و (6, 9) ميله 1.5. كم k؟",["3","15","6","−3"],"(9−k)/4 = 1.5 فيكون k = 3."],
+[1,4,1,"ما معادلة المستقيم الذي ميله 4 ومقطعه الصادي −1؟",["y = 4x − 1","y = −x + 4","y = 4x + 1","y = −4x − 1"],"الصيغة y = mx + b."],
+[1,4,2,"ما معادلة المستقيم المار بـ (2, 5) وميله −3؟",["y − 5 = −3(x − 2)","y + 5 = −3(x + 2)","y − 2 = −3(x − 5)","y − 5 = 3(x − 2)"],"صيغة الميل ونقطة: y − y₁ = m(x − x₁)."],
+[1,4,2,"ما المقطع الصادي للمستقيم 2x + 3y = 12؟",["4","6","12","−2/3"],"عند x = 0: y = 4."],
+[1,4,3,"ما معادلة الموازي لـ y = 2x + 1 والمار بـ (3, 4)؟",["y = 2x − 2","y = 2x + 4","y = −0.5x + 5.5","y = 2x + 2"],"الميل 2، و 4 = 6 + b فيكون b = −2."],
+[1,5,1,"ما المسافة بين النقطة (3, 7) والمستقيم y = 2؟",["5","9","3","7"],"المسافة الرأسية |7 − 2| = 5."],
+[1,5,2,"ما المسافة بين المستقيمين x = −2 و x = 5؟",["7","3","10","5"],"|5 − (−2)| = 7."],
+[1,5,3,"ما المسافة بين النقطة (0, 0) والمستقيم y = −x + 4؟",["2√2","4","√2","4√2"],"العمودي y = x يقطعه في (2, 2)، والمسافة √8 = 2√2."],
+[1,5,3,"ما المسافة بين y = x و y = x + 6؟",["3√2","6","6√2","3"],"العمودي y = −x يقطع الثاني في (−3, 3)، والمسافة √18 = 3√2."],
+[2,0,1,"مثلث زواياه 30°، 40°، 110°. ما تصنيفه؟",["منفرج الزاوية","حاد الزوايا","قائم الزاوية","متطابق الزوايا"],"فيه زاوية أكبر من 90°."],
+[2,0,2,"أضلاع مثلث 5، 5، 8. ما تصنيفه بحسب الأضلاع؟",["متطابق الضلعين","متطابق الأضلاع","مختلف الأضلاع","قائم الزاوية"],"فيه ضلعان متطابقان."],
+[2,0,3,"مثلث متطابق الأضلاع، ضلعان منه 2x + 1 و 3x − 4. ما طول ضلعه؟",["11","5","9","33"],"2x + 1 = 3x − 4، x = 5، الضلع 11."],
+[2,1,1,"زاويتان في مثلث 50° و 60°. كم الثالثة؟",["70°","110°","80°","250°"],"مجموع زوايا المثلث 180°."],
+[2,1,2,"زاوية خارجية 120°، وإحدى الداخليتين البعيدتين 45°. كم الأخرى؟",["75°","60°","15°","165°"],"الخارجية تساوي مجموع البعيدتين."],
+[2,1,3,"زوايا مثلث بنسبة 2 : 3 : 4. كم الكبرى؟",["80°","90°","60°","100°"],"9x = 180، x = 20، الكبرى 80°."],
+[2,2,1,"△ABC ≅ △DEF. الزاوية B تناظر:",["E","D","F","A"],"ترتيب الرؤوس يحدد التناظر."],
+[2,2,2,"△ABC ≅ △XYZ، و m∠A = 40°، m∠Y = 75°. كم m∠C؟",["65°","75°","40°","115°"],"∠B = ∠Y = 75°، فتكون ∠C = 65°."],
+[2,3,1,"ثلاثة أضلاع تطابق نظائرها. ما حالة التطابق؟",["SSS","SAS","ASA","AAS"],"تطابق الأضلاع الثلاثة."],
+[2,3,2,"في SAS، أين تقع الزاوية المتطابقة؟",["محصورة بين الضلعين","مقابلة لأحد الضلعين","في أي موضع","قائمة دائمًا"],"يجب أن تكون الزاوية محصورة."],
+[2,3,3,"AB ≅ CB، و D منتصف AC. لماذا △ABD ≅ △CBD؟",["SSS","ASA","AAS","AAA"],"AB ≅ CB و AD ≅ CD و BD مشترك."],
+[2,4,1,"زاويتان والضلع المحصور بينهما. ما الحالة؟",["ASA","AAS","SAS","SSS"],"الضلع بين الزاويتين."],
+[2,4,2,"أي مما يلي لا يثبت تطابق مثلثين؟",["AAA","AAS","ASA","SSS"],"تطابق الزوايا وحدها لا يحدد الأطوال."],
+[2,4,3,"∠A ≅ ∠D، ∠B ≅ ∠E، BC ≅ EF. ما الحالة؟",["AAS","ASA","SAS","SSS"],"BC ليس محصورًا بين A و B."],
+[2,5,1,"مثلث متطابق الضلعين زاوية رأسه 40°. كم زاوية القاعدة؟",["70°","40°","140°","50°"],"(180 − 40) ÷ 2 = 70°."],
+[2,5,2,"كم قياس كل زاوية في المثلث المتطابق الأضلاع؟",["60°","45°","90°","30°"],"180 ÷ 3 = 60°."],
+[2,5,3,"مثلث متطابق الضلعين زاوية قاعدته (2x + 5)° وزاوية رأسه (x + 20)°. كم x؟",["30","15","25","50"],"2(2x+5) + x + 20 = 180، 5x = 150، x = 30."],
+[2,6,1,"ما منتصف القطعة بين (0, 0) و (2a, 0)؟",["(a, 0)","(2a, 0)","(0, a)","(a, a)"],"متوسط الإحداثيين."],
+[2,6,2,"مثلث متطابق الضلعين قاعدته من (0, 0) إلى (2a, 0) وارتفاعه b. ما رأسه الثالث؟",["(a, b)","(2a, b)","(0, b)","(b, a)"],"الرأس فوق منتصف القاعدة."],
+[2,6,3,"رؤوس مثلث (0,0) و (6,0) و (0,8). ما محيطه؟",["24","14","48","20"],"الوتر √(36+64) = 10، والمحيط 24."],
+[3,0,1,"نقطة على العمود المنصف لقطعة تكون:",["على بعدين متساويين من طرفيها","منتصف القطعة دائمًا","أقرب إلى أحد الطرفين","على امتداد القطعة"],"نظرية العمود المنصف."],
+[3,0,2,"ما نقطة تلاقي منصفات زوايا المثلث؟",["مركز الدائرة الداخلية","مركز الدائرة الخارجية","مركز الثقل","ملتقى الارتفاعات"],"وهي على أبعاد متساوية من الأضلاع."],
+[3,0,3,"P على منصف زاوية، وبعداها عن ضلعيها 3x + 2 و 5x − 8. كم البعد؟",["17","5","15","23"],"3x+2 = 5x−8، x = 5، البعد 17."],
+[3,1,1,"ما نقطة تلاقي القطع المتوسطة؟",["مركز المثلث","مركز الدائرة الداخلية","ملتقى الارتفاعات","مركز الدائرة الخارجية"],"ويسمى مركز ثقل المثلث."],
+[3,1,2,"طول قطعة متوسطة 12. كم بعد المركز عن الرأس؟",["8","4","6","9"],"البعد ثلثا القطعة."],
+[3,1,3,"رؤوس مثلث (0,0) و (6,0) و (3,9). ما مركزه؟",["(3, 3)","(3, 4.5)","(4.5, 3)","(3, 6)"],"متوسط الإحداثيات الثلاثة."],
+[3,2,1,"أكبر زاوية في المثلث تقابل:",["أطول ضلع","أقصر ضلع","الضلع الأوسط","أي ضلع"],"الأكبر يقابل الأطول."],
+[3,2,2,"في △ABC: AB = 7، BC = 4، AC = 9. ما أكبر زاوية؟",["∠B","∠A","∠C","متساوية"],"∠B تقابل AC الأطول."],
+[3,3,1,"أول خطوة في البرهان غير المباشر:",["افتراض أن النتيجة خاطئة","افتراض أن النتيجة صحيحة","رسم جدول صواب","إثبات تطابق مثلثين"],"ثم نصل إلى تناقض."],
+[3,3,2,"لإثبات x > 5 برهانًا غير مباشر نفترض:",["x ≤ 5","x < 5","x = 5","x ≥ 5"],"نفي «أكبر من» هو «أصغر من أو يساوي»."],
+[3,4,1,"أي أطوال تكوّن مثلثًا؟",["4، 5، 6","2، 3، 5","1، 4، 8","3، 3، 7"],"مجموع كل ضلعين أكبر من الثالث."],
+[3,4,2,"ضلعان 6 و 10. ما مدى الضلع الثالث x؟",["4 < x < 16","6 < x < 10","4 ≤ x ≤ 16","0 < x < 16"],"بين الفرق والمجموع."],
+[3,4,3,"ضلعان 5 و 9. كم عددًا صحيحًا يصلح للضلع الثالث؟",["9","10","8","13"],"4 < x < 14: الأعداد من 5 إلى 13 وعددها 9."],
+[3,5,1,"مثلثان فيهما ضلعان متطابقان، والزاوية المحصورة في الأول أكبر. فالضلع الثالث في الأول:",["أطول","أقصر","مساوٍ","لا يمكن المقارنة"],"متباينة SAS."],
+[3,5,2,"ضلعان متطابقان، والضلع الثالث 8 في الأول و6 في الثاني. الزاوية المحصورة في الأول:",["أكبر","أصغر","مساوية","قائمة دائمًا"],"عكس متباينة SAS."],
+[3,5,3,"ضلعان متطابقان، الزاويتان المحصورتان (2x)° و 50°، والضلع المقابل لـ (2x)° أطول. ما مدى x؟",["25 < x < 90","x < 25","x > 50","0 < x < 25"],"50 < 2x < 180."],
+[0, 2, 2, "متى تكون العبارة الشرطية الثنائية p ↔ q صائبة؟", ["إذا كان لـ p و q قيمة الصواب نفسها", "إذا كانت p صائبة فقط", "إذا اختلفت قيمتاهما", "دائمًا"], "الثنائية تعني p → q و q → p معًا."],
+[1, 5, 3, "ما معادلة العمود المنصف للقطعة من (0,0) إلى (4,2)؟", ["y = −2x + 5", "y = 2x − 3", "y = 0.5x", "y = −2x + 4"], "المنتصف (2,1) وميل العمودي −2."],
+[2, 4, 2, "مثلثان قائمان تطابق فيهما الوتر وأحد الساقين. ما الحالة؟", ["HL (وتر وساق)", "AAA", "SSA لأي مثلث", "ASA"], "حالة خاصة بالمثلثات القائمة."],
+[3, 0, 2, "رؤوس مثلث قائم (0,0) و (6,0) و (0,8). ما مركز الدائرة الخارجية؟", ["(3, 4)", "(0, 0)", "(2, 2)", "(6, 8)"], "في المثلث القائم هو منتصف الوتر."],
+[3, 1, 1, "ما نقطة تلاقي ارتفاعات المثلث؟", ["ملتقى الارتفاعات", "مركز الدائرة الداخلية", "مركز المثلث", "مركز الدائرة الخارجية"], "هذا هو اسمها."],
+[3, 1, 3, "أين يقع ملتقى ارتفاعات المثلث القائم؟", ["عند رأس الزاوية القائمة", "عند منتصف الوتر", "خارج المثلث", "داخل المثلث بعيدًا عن الأضلاع"], "الساقان ارتفاعان ويلتقيان في رأس القائمة."],
+[3, 2, 2, "زاوية خارجية للمثلث تكون دائمًا:", ["أكبر من كل من الداخليتين البعيدتين", "أصغر من الداخليتين البعيدتين", "مساوية للداخلية المجاورة", "منفرجة"], "متباينة الزاوية الخارجية."]
+]}
+</script>
+<script src="bio.js"></script><script src="en-u1.js"></script><script src="en-u2.js"></script><script src="en-u3.js"></script><script src="en-u4.js"></script><script src="en-u5.js"></script><script src="en-u6.js"></script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),app=document.getElementById('app'),L=['','سهل','متوسط','صعب'];
+let S={};try{S=JSON.parse(localStorage.getItem('eb1'))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem('eb1',JSON.stringify(S))}catch(e){}};
+function el(tag,text,cls,on,to=app){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;if(on)e.onclick=on;to.append(e);return e}
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+function home(){app.innerHTML='';const v=mcq().filter(([,n])=>n in S).map(([,n])=>S[n]),ok=v.filter(x=>x).length;
+el('p','أهلًا بك، ابدأ بفصل وحلّ على راحتك.');
+const c=el('div',`حللت ${v.length} من ${mcq().length} سؤالًا — صحيح ${ok}، خطأ ${v.length-ok}`,'card');
+const p=el('progress','','',null,c);p.max=mcq().length;p.value=v.length;
+menu();let sub;
+D.chapters.forEach((h,i)=>{if((h.s||'رياضيات 1-1')!==sub){sub=h.s||'رياضيات 1-1';el('h2',sub)}const n=mcq().filter(([q])=>q[0]==i).length;const b=el('button',i<100?`${i+1}. ${h.name}`:h.name,'card ch',()=>chapter(i));el('small',n?`${n} سؤالًا — الإنجاز ${Math.round(mcq().filter(([q,k])=>q[0]==i&&k in S).length/n*100)}%`:'الأسئلة في جزء قادم','',null,b)})}
+function chapter(i){app.innerHTML='';el('button','رجوع','',home);el('h2',D.chapters[i].name);
+const all=D.questions.map((q,n)=>[q,n]).filter(x=>x[0][0]==i&&x[0][4]);
+const s=el('select','');s.setAttribute('aria-label','مستوى الصعوبة');['كل المستويات','سهل','متوسط','صعب'].forEach((t,k)=>el('option',t,'',null,s).value=k);
+const start=l=>{const list=all.filter(([q])=>(l<0||q[1]==l)&&(+s.value==0||q[2]==s.value));list.length?quiz(i,mix(list),0,0):msg.textContent='لا توجد أسئلة بهذا الاختيار، غيّر المستوى أو الدرس.'};
+el('button','تدريب على كل الدروس','go ch card',()=>start(-1));const msg=el('p','');const some=l=>l.length?l:null;
+const rnd=(l,n)=>{const a=all.filter(([q])=>(l<0||q[1]==l)&&(+s.value==0||q[2]==s.value));a.length?exam(mix(a).slice(0,n),0):msg.textContent='لا توجد أسئلة بهذا المستوى.'};
+el('button','🎲 اختبار شامل للوحدة أو الفصل (20)','card ch',()=>rnd(-1,20));
+el('button','🔁 أعد أخطائي','card ch',()=>{const w=all.filter(x=>S[x[1]]===0);w.length?quiz(i,mix(w),0,0):msg.textContent='لا توجد أخطاء محفوظة هنا.'});
+D.chapters[i].lessons.forEach((t,l)=>{const q=all.filter(x=>x[0][1]==l),done=q.filter(x=>S[x[1]]!==undefined),right=done.filter(x=>S[x[1]]).length;
+const b=el('button',t,'card ch',()=>start(l));el('small',`الإنجاز: ${done.length} من ${q.length} (${q.length?Math.round(done.length/q.length*100):0}%)`,'',null,b);el('small',done.length?`إتقانك: ${Math.round(right/done.length*100)}%${right/done.length<.7?' — يحتاج تدريب':''}`:`${q.length} أسئلة`,'',null,b);el('button','🎲 اختبار عشوائي: '+t,'',()=>rnd(l,10))})}
+function quiz(i,list,k,score){app.innerHTML='';el('button','خروج','',()=>chapter(i));
+if(k==list.length){X.hist.push(`${new Date().toLocaleDateString('en-GB')} — ${D.chapters[i].name} (تدريب): ${score}/${list.length} (${Math.round(score/list.length*100)}%)`);X.hist=X.hist.slice(-50);keep();el('h2',`درجتك ${score} من ${list.length} (${Math.round(score/list.length*100)}%)`);el('button','أعد المحاولة','go',()=>quiz(i,mix(list),0,0));return}
+const [q,n]=list[k];if(k<list.length-1)el('button','تخطي والعودة لاحقًا','',()=>{list.push(list.splice(k,1)[0]);quiz(i,list,k,score)});el('p',`سؤال ${k+1} من ${list.length} — ${L[q[2]]}`);el('div',q[3],'card').dir='auto';
+let done=false;const bs=mix(q[4]).map(o=>{const b=el('button',o,'opt',()=>{if(done)return;done=true;const r=o===q[4][0];S[n]=r?1:0;save();
+bs.forEach(x=>{if(x.textContent===q[4][0])x.classList.add('ok')});if(!r)b.classList.add('no');
+el('div',(r?'✅ صحيح. ':'❌ خطأ. ')+q[5],'card');el('button','التالي','go',()=>quiz(i,list,k+1,score+(r?1:0)))});b.dir='auto';return b})}
+let X={ed:{},ch:[],hist:[],next:[]};try{Object.assign(X,JSON.parse(localStorage.getItem('eb2')))}catch(e){}
+const keep=()=>{try{localStorage.setItem('eb2',JSON.stringify(X))}catch(e){msg2('تعذر الحفظ في هذا المتصفح')}},msg2=t=>el('p',t,'card');
+[[0,0,3,'أعط تخمينًا عن مجموع ثلاثة أعداد صحيحة متتالية، ثم برره.','التخمين: المجموع يقبل القسمة على 3.\nn + (n+1) + (n+2) = 3n+3 = 3(n+1).'],
+[0,5,2,'أثبت: إذا كان 4x − 6 = 14 فإن x = 5 (برهان ذو عمودين).','1) 4x−6=14 (معطى)\n2) 4x=20 (الجمع للمساواة)\n3) x=5 (القسمة للمساواة)'],
+[0,6,2,'إذا كان AB ≅ CD فأثبت أن CD ≅ AB.','1) AB ≅ CD (معطى)\n2) AB = CD (تعريف التطابق)\n3) CD = AB (التماثل)\n4) CD ≅ AB (تعريف التطابق)'],
+[0,7,3,'أثبت أن الزاويتين المتقابلتين بالرأس ∠1 و ∠3 متطابقتان.','∠1 و ∠2 متكاملتان، و ∠2 و ∠3 متكاملتان، فمكملتا الزاوية نفسها متطابقتان: ∠1 ≅ ∠3.'],
+[1,4,2,'اكتب معادلة المستقيم المار بـ (1, 2) و (4, 11) مع الخطوات.','m = (11−2)/(4−1) = 3\ny − 2 = 3(x − 1)\ny = 3x − 1'],
+[1,5,3,'أوجد المسافة بين النقطة (4, 1) والمستقيم y = x + 1.','العمودي: y = −x + 5. التقاطع: x+1 = −x+5 فيكون (2, 3).\nالمسافة √(4+4) = 2√2.'],
+[2,1,2,'برهن أن الزاويتين الحادتين في المثلث القائم متتامتان.','m∠A+m∠B+m∠C=180 و m∠C=90، إذن m∠A+m∠B=90.'],
+[2,3,3,'M منتصف كل من AB و CD المتقاطعتين. أثبت △AMC ≅ △BMD.','AM≅BM و CM≅DM (تعريف المنتصف)\n∠AMC≅∠BMD (متقابلتان بالرأس)\nإذن التطابق بـ SAS.'],
+[3,3,3,'أثبت بطريقة غير مباشرة: لا يمكن أن يحوي المثلث زاويتين منفرجتين.','نفترض وجود منفرجتين، فيكون مجموعهما أكبر من 180°، وهذا يناقض أن مجموع الزوايا الثلاث 180°. فالافتراض خاطئ.'],
+[3,4,2,'هل تصلح الأطوال 7، 8، 16 لمثلث؟ برر.','لا، لأن 7 + 8 = 15 وهو ليس أكبر من 16.']
+].forEach((e,i)=>D.questions[5000+i]=[e[0],e[1],e[2],e[3],null,e[4]]);
+(window.BIO||[]).forEach(([name,lessons,txt,match],c)=>{D.chapters[200+c]={s:'الأحياء',name,lessons,match};txt.trim().split('\n').forEach((line,i)=>{const a=line.split('|');D.questions[100000+c*1000+i]=a[0]==='E'?[200+c,+a[1],+a[2],a[3],null,a[4]]:[200+c,+a[0],+a[1],a[2],a[3].split(';'),a[4]||'']})});
+(window.EN||[]).forEach(u=>{const c=99+u.u;D.chapters[c]={s:'English',name:u.name,lessons:['Grammar','Vocabulary']};u.q.forEach((q,i)=>(q=[q[0]<2?0:1,...q.slice(1)],D.questions[10000*u.u+i]=q[2]===null?[c,q[0],q[1],q[3],null,q[4]]:[c,...q]))});
+X.ch.forEach(c=>c.i<D.chapters.length?D.chapters[c.i].lessons.push(c.l):D.chapters.push({s:c.s,name:c.n,lessons:[c.l]}));
+if(X.v!==5){const old=X.v||0;for(const k in X.ed){const q=X.ed[k];if(q&&q[0]>=100&&q[0]<106){const l=q[1];if(old===4)q[1]=l<2?0:l<5?1:l-3;else if(old===2)q[1]=l<2?0:1;else if(!old)q[1]=l<2?0:1}}X.v=5}
+for(const k in X.ed){if(X.ed[k])D.questions[k]=X.ed[k];else delete D.questions[k]}
+const every=()=>Object.entries(D.questions),mcq=()=>every().filter(([,q])=>q[4]).map(([n,q])=>[q,n]);
+let page=t=>{app.innerHTML='';el('button','الرئيسية','',home);el('h2',t)};
+function pick(label,items,to=app){const w=el('label',label,'card',null,to),s=el('select','','',null,w);items.forEach(([v,t])=>el('option',t,'',null,s).value=v);return s}
+function field(label,tag='input',to=app){const w=el('label',label,'card',null,to),f=el(tag,'','',null,w);f.dir='auto';f.style.cssText='width:100%;font:inherit';return f}
+function menu(){const g=el('div','');[['📝 اختبار تجريبي',setup],['🎲 اختبار عشوائي',()=>setup(true)],['✍️ الأسئلة المقالية',essays],['📊 إحصائياتي',stats],['⚙️ إدارة الأسئلة',admin]].forEach(([t,f])=>el('button',t,'card',()=>f(),g));
+const weak={};mcq().forEach(([q,n])=>{if(n in S){const w=weak[q[0]+'-'+q[1]]||=[0,0];w[0]+=S[n];w[1]++}});
+const bad=Object.entries(weak).filter(([,w])=>w[0]/w[1]<.7);if(bad.length){el('h2','تحتاج تدريب');bad.forEach(([k])=>{const [c,l]=k.split('-');el('button',D.chapters[c].name+' — '+D.chapters[c].lessons[l],'card ch',()=>quiz(+c,mix(mcq().filter(([q])=>q[0]==c&&q[1]==l)),0,0))})}
+if(X.hist.length){el('h2','آخر الاختبارات');X.hist.slice(-3).reverse().forEach(h=>el('div',h,'card'))}
+el('h2','الاختبارات القادمة');X.next.forEach((t,i)=>el('button',t+' ✕','card ch',()=>{X.next.splice(i,1);keep();home()}));
+const n=field('اسم الاختبار'),d=field('التاريخ');d.type='date';el('button','إضافة موعد','',()=>{if(n.value){X.next.push(n.value+' — '+d.value);keep();home()}})}
+function stats(){page('إحصائياتي');const line=(t,a)=>{const d=a.filter(([,n])=>n in S),ok=d.filter(([,n])=>S[n]).length,pc=(x,y)=>y?Math.round(x/y*100):0;el('div',`${t}: أجبت ${d.length} من ${a.length} (إنجاز ${pc(d.length,a.length)}%) — صحيح ${ok}، خطأ ${d.length-ok}، النسبة ${pc(ok,d.length)}%`,'card').dir='auto'};
+line('الكل',mcq());const w=mcq().filter(([,n])=>S[n]===0);if(w.length)el('button',`🔁 أعد كل أخطائي (${w.length})`,'go',()=>quiz(w[0][0][0],mix(w),0,0));
+D.chapters.forEach((h,i)=>{const a=mcq().filter(([q])=>q[0]==i);if(!a.length)return;el('h2',h.name);line('المجموع',a);h.lessons.forEach((t,l)=>{const b=a.filter(([q])=>q[1]==l);if(b.length)line(t,b)})});
+el('h2','سجل المحاولات');X.hist.slice().reverse().forEach(h=>el('div',h,'card').dir='auto')}
+function setup(rand){page(rand?'اختبار عشوائي':'اختبار تجريبي');const c=pick('الفصل',D.chapters.map((h,i)=>[i,h.name]).filter(Boolean));
+const k=pick('عدد الأسئلة',[5,10,20,30].map(v=>[v,v])),m=rand?null:pick('الوقت',[10,20,30,45].map(v=>[v,v+' دقيقة']));
+el('button','ابدأ','go',()=>{const l=mix(mcq().filter(([q])=>q[0]==c.value)).slice(0,+k.value);if(!l.length)return msg2('لا توجد أسئلة في هذا الفصل');exam(l,m?m.value*60:0)})}
+function exam(list,limit){const opts=list.map(([q])=>mix(q[4])),ans=[],start=Date.now();let i=0,clock,timer=setInterval(tick,1000);
+const used=()=>Math.round((Date.now()-start)/1000),fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+function tick(){if(!clock.isConnected)return clearInterval(timer);if(limit&&used()>=limit)return end();clock.textContent='⏱ '+fmt(limit?limit-used():used())}
+function frame(){app.innerHTML='';clock=el('p','');tick()}
+function show(){frame();el('p',`سؤال ${i+1} من ${list.length}`);el('div',list[i][0][3],'card').dir='auto';
+opts[i].forEach(o=>{const b=el('button',o,'opt'+(ans[i]===o?' go':''),()=>{ans[i]=o;show()});b.dir='auto'});
+if(i)el('button','السابق','',()=>{i--;show()});if(i<list.length-1)el('button','التالي','',()=>{i++;show()});el('button','مراجعة وتسليم','go',review)}
+function review(){frame();el('h2','مراجعة الإجابات');list.forEach((x,j)=>el('button',`${j+1}. ${ans[j]??'بدون إجابة'}`,'card ch',()=>{i=j;show()}));el('button','تسليم','go',end)}
+function end(){clearInterval(timer);const t=limit?Math.min(used(),limit):used(),by={};let ok=0,skip=0;
+list.forEach(([q,n],j)=>{const r=ans[j]===q[4][0];ok+=r;if(ans[j]===undefined)skip++;S[n]=r?1:0;const w=by[q[1]]||=[0,0];w[0]+=r;w[1]++});save();
+const pct=Math.round(ok/list.length*100),h=D.chapters[list[0][0][0]];X.hist.push(`${new Date().toLocaleDateString('en-GB')} — ${h.name}: ${ok}/${list.length} (${pct}%)`);X.hist=X.hist.slice(-50);
+page(`درجتك ${ok} من ${list.length} (${pct}%)`);keep();el('div',`صحيح ${ok}، خطأ ${list.length-ok-skip}، بدون إجابة ${skip}، الوقت ${fmt(t)}`,'card');
+Object.entries(by).forEach(([l,w])=>{const p=w[0]/w[1];el('div',`${h.lessons[l]}: ${p>=.85?'ممتاز':p>=.7?'جيد':'يحتاج تدريب'} (${w[0]}/${w[1]})`,'card')});
+list.forEach(([q],j)=>{if(ans[j]!==q[4][0])el('div',`${q[3]}\nإجابتك: ${ans[j]??'—'}\nالصحيحة: ${q[4][0]}\n${q[5]}`,'card no').style.whiteSpace='pre-line'})}
+show()}
+function essays(){page('الأسئلة المقالية');every().filter(([,q])=>!q[4]).forEach(([n,q])=>{const c=el('div','','card');el('small',D.chapters[q[0]].name+' — '+D.chapters[q[0]].lessons[q[1]],'',null,c);el('p',q[3],'',null,c).dir='auto';
+const a=field('حلك','textarea',c);a.rows=4;try{a.value=localStorage.getItem('eb-a'+n)||''}catch(e){}a.oninput=()=>{try{localStorage.setItem('eb-a'+n,a.value)}catch(e){}};
+const b=el('button','أنهيت، أظهر الحل','',()=>{if(!a.value.trim())return a.placeholder='اكتب محاولتك أولًا';b.disabled=true;el('p',q[5],'',null,c).style.whiteSpace='pre-line'},c)})}
+function put(id,q){D.questions[id]=q;X.ed[id]=q}
+function admin(id){page('إدارة الأسئلة');const q=id?D.questions[id]:null;
+const c=pick('الفصل',D.chapters.map((h,i)=>[i,h.name]).filter(Boolean)),l=pick('الدرس',[]),fill=()=>{l.innerHTML='';D.chapters[c.value].lessons.forEach((t,i)=>el('option',t,'',null,l).value=i)};
+const lv=pick('الصعوبة',[[1,'سهل'],[2,'متوسط'],[3,'صعب']]),ty=pick('النوع',[['m','اختيار من متعدد'],['e','مقالي']]);
+const tx=field('نص السؤال','textarea'),op=field('الخيارات: كل خيار في سطر، والأول هو الصحيح','textarea'),ex=field('الشرح أو الحل','textarea');op.rows=4;
+const list=el('div',''),show=()=>{list.innerHTML='';every().filter(([,x])=>x[0]==c.value&&x[1]==l.value).forEach(([n,x])=>{const d=el('div',x[3],'card',null,list);el('button','تعديل','',()=>admin(n),d);let sure=false;const b=el('button','حذف','',()=>{if(!sure){sure=true;b.textContent='اضغط للتأكيد';return}delete D.questions[n];X.ed[n]=null;keep();show()},d)})};
+if(q){c.value=q[0]}fill();if(q){l.value=q[1];lv.value=q[2];ty.value=q[4]?'m':'e';tx.value=q[3];op.value=(q[4]||[]).join('\n');ex.value=q[5]}
+c.onchange=()=>{fill();show()};l.onchange=show;
+el('button',q?'حفظ التعديل':'إضافة السؤال','go',()=>{const o=op.value.split('\n').map(s=>s.trim()).filter(Boolean);if(!tx.value.trim()||(ty.value=='m'&&new Set(o).size<2))return msg2('اكتب السؤال وخيارين مختلفين على الأقل');
+if(!q&&every().some(([,x])=>x[3]===tx.value.trim()))return msg2('السؤال موجود من قبل');
+put(id||Date.now(),[+c.value,+l.value,+lv.value,tx.value.trim(),ty.value=='m'?o:null,ex.value]);keep();admin()});
+app.append(list);show();
+el('h2','فصل أو درس أو مادة جديدة');const sj=field('المادة (لفصل جديد)'),cn=field('اسم فصل جديد (اتركه فارغًا لإضافة درس للفصل المختار أعلاه)'),ln=field('اسم الدرس');
+el('button','إضافة','',()=>{if(!ln.value)return msg2('اكتب اسم الدرس');const i=cn.value?Object.keys(D.chapters).filter(k=>k<100).length:+c.value,r={i,s:sj.value||'رياضيات 1-1',n:cn.value,l:ln.value};X.ch.push(r);cn.value?D.chapters[i]={s:r.s,name:r.n,lessons:[r.l]}:D.chapters[i].lessons.push(r.l);keep();admin()});
+el('h2','استيراد وتصدير');const io=field('JSON أو CSV. أعمدة CSV: الفصل، الدرس، الصعوبة، السؤال، الصحيح، خطأ1، خطأ2، خطأ3، الشرح','textarea');io.rows=5;
+const f=field('أو اختر ملفًا');f.type='file';f.accept='.json,.csv';f.onchange=async()=>io.value=await f.files[0].text();
+el('button','تصدير (انسخ من المربع)','',()=>{io.value=JSON.stringify(every().map(e=>e[1]))});
+el('button','استيراد','go',()=>{let rows;try{const t=io.value.replace(/^\uFEFF/,'').trim();rows=t[0]=='['?JSON.parse(t):csv(t).map(r=>[r[0]-1,r[1]-1,+r[2],r[3],r.slice(4,8).filter(Boolean),r[8]||''])}catch(e){return msg2('الملف غير صالح')}
+const have=new Set(every().map(e=>e[1][3]));let n=0;rows.forEach(r=>{if(Array.isArray(r)&&D.chapters[r[0]]?.lessons[r[1]]&&[1,2,3].includes(r[2])&&r[3]&&!have.has(r[3])&&(r[4]===null||r[4]?.length>1)){have.add(r[3]);put(Date.now()+n++,[r[0],r[1],r[2],String(r[3]),r[4]&&r[4].map(String),String(r[5]||'')])}});keep();msg2(`تم استيراد ${n} من ${rows.length}`)})}
+function csv(t){const rows=[[]];let c='',q=false;for(let i=0;i<t.length;i++){const h=t[i];if(q){if(h=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=h}else if(h=='"')q=true;else if(h==','){rows.at(-1).push(c);c=''}else if(h=='\n'){rows.at(-1).push(c.trim());c='';rows.push([])}else c+=h}rows.at(-1).push(c.trim());return rows.filter(r=>r.length>4&&!isNaN(r[0]))}
+document.getElementById('t').onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme=='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=d?'light':'dark'};
+home();
+</script><script src="ui.js"></script></body></html>
