@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>بنك الاختبارات</title>
+<meta name="claude:search" content="بنك أسئلة تفاعلي بالعربية لرياضيات الصف الأول الثانوي. يختار الطالب الفصل والدرس ويتدرب سؤالًا سؤالًا مع الشرح، ويُحفظ تقدمه في المتصفح. Exam Bank.">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef3f6;--card:#fff;--ink:#15303f;--mute:#5a7282;--line:#d3dfe6;--acc:#0b6e8a;--on:#fff;--ok:#1f7a4d;--no:#b3403a;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1d26;--card:#172a36;--ink:#e6eff4;--mute:#9bb2c0;--line:#2b4352;--acc:#5cc3dc;--on:#08222c;--ok:#6fd3a1;--no:#f08c85;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1d26;--card:#172a36;--ink:#e6eff4;--mute:#9bb2c0;--line:#2b4352;--acc:#5cc3dc;--on:#08222c;--ok:#6fd3a1;--no:#f08c85;color-scheme:dark}
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 'Readex Pro',Tahoma,sans-serif}
+main{max-width:720px;margin:auto;padding:16px}header{display:flex;justify-content:space-between;align-items:center}
+h1{font-size:1.5rem;margin:0}h2{font-size:1.15rem}
+button,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;cursor:pointer}
+.go{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.ch{display:block;width:100%;text-align:right}small{color:var(--mute);display:block}
+.opt{display:block;width:100%;text-align:right;margin:8px 0}.ok{border:2px solid var(--ok)}.no{border:2px solid var(--no)}
+progress{width:100%;accent-color:var(--acc)}
+</style><style>
+:root,:root[data-theme=light]{--bg:#f3f6fa;--card:#fff;--ink:#0f2440;--mute:#5d7089;--line:#dde5ef;--acc:#1d4ed8;--on:#fff;--soft:#e3edff;--ok:#15803d;--no:#c62828;--hero:linear-gradient(135deg,#0b2a5b,#1d4ed8);color-scheme:light}
+:root[data-theme=dark]{--bg:#0a1424;--card:#111f36;--ink:#e8eefb;--mute:#93a5c4;--line:#213455;--acc:#7aa8ff;--on:#07142b;--soft:#1a2d4f;--ok:#5ed39a;--no:#ff8a80;color-scheme:dark}
+main{max-width:1040px}header{display:none}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:4px;align-items:center;padding:8px 12px;overflow-x:auto;white-space:nowrap}
+nav b{color:var(--acc);letter-spacing:1px;margin-inline-end:10px}nav button{border:0;background:none;padding:6px 10px;font-size:.9rem}nav button.on{background:var(--soft);color:var(--acc);font-weight:600}
+#app{animation:in .3s ease}@keyframes in{from{opacity:0;transform:translateY(8px)}}@keyframes pop{from{transform:scale(.6);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+button{min-height:42px;transition:transform .15s,border-color .15s}button:hover{border-color:var(--acc)}button:active{transform:scale(.97)}button:disabled{opacity:.45;cursor:default}
+button,select,input,textarea{margin-block:3px;margin-inline-end:6px}input,textarea{color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px}
+.card{border-radius:18px;box-shadow:0 4px 16px #0b2a5b12;padding:18px}button.card{text-align:right}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.stats{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}.grid>.card{margin:0;display:flex;flex-direction:column;gap:6px}
+.big{font-size:1.9rem;font-weight:600;color:var(--acc)}.hero{background:var(--hero);color:#fff;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:28px}.hero h2{font-size:1.7rem;margin:0}.hero p{margin:6px 0 14px}.hero svg{width:150px}
+svg.i{width:30px;height:30px;stroke:var(--acc);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.go{background:var(--acc);color:var(--on)}.hero .go{background:#fff;color:#0b2a5b}.soon{opacity:.6}
+.opt{border-radius:14px;padding:14px;text-align:start}.sel{border:2px solid var(--acc);background:var(--soft)}
+.nums{display:flex;flex-wrap:wrap}.nums button{width:42px;padding:0}.ans{background:var(--soft)}.cur{border:2px solid var(--acc)}.flag{border-bottom:4px solid #d99a00}
+.bar{display:flex;gap:8px;align-items:flex-end;height:140px;direction:ltr}.bar div{flex:1;background:var(--acc);border-radius:6px 6px 0 0;min-height:3px;position:relative;max-width:48px}.bar span{position:absolute;bottom:100%;font-size:11px;width:100%;text-align:center}
+.ring{width:150px;height:150px;border-radius:50%;margin:auto;display:grid;place-items:center;animation:pop .5s;background:conic-gradient(var(--ok) calc(var(--p)*1%),var(--line) 0)}.ring b{background:var(--card);width:118px;height:118px;border-radius:50%;display:grid;place-items:center;font-size:2rem}
+nav{background:#0b1b3f;border:0}nav b,nav button{color:#fff}nav button.on{background:#ffffff1f;color:#8fb4ff}
+nav button:nth-of-type(1){order:1}nav button:nth-of-type(4){order:2}nav button:nth-of-type(2){order:3}nav button:nth-of-type(5){order:4}nav button:nth-of-type(3){order:5}nav button:nth-of-type(6){order:6;margin-inline-start:auto}nav button:nth-of-type(7){order:7}
+.hero2{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap-reverse;text-align:center;padding:16px 0}.hero2>div{flex:1 1 260px}.hero2 svg{flex:1 1 220px;max-width:360px;margin:auto}.hero2 h2{margin:0;font-size:1.6rem}.hero2 p{margin:4px}.brand{font-size:2.6rem;font-weight:700;color:var(--acc)}.hero2 .go{padding:10px 44px}
+.band{display:grid;grid-template-columns:repeat(4,1fr);background:#0b1b3f;color:#fff;border-radius:18px;padding:18px 4px;text-align:center;font-size:.8rem}.band>div+div{border-inline-start:1px solid #ffffff26}.band .big{color:#fff;font-size:1.5rem}
+.subs{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}.subs .card{margin:0;text-align:center;display:flex;flex-direction:column;align-items:center}.ico{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;color:#fff;font-size:1.5rem;font-weight:700}
+.row{display:flex;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:6px 0;font-size:.85rem}
+.ico{direction:ltr}
+</style></head><body><main>
+<header><h1>📐 بنك الاختبارات</h1><button id="t" aria-label="الوضع الليلي">🌓</button></header>
+<div id="app"></div></main>
+<script type="application/json" id="data">
+{"chapters":[
+{"name":"التبرير والبرهان","lessons":["التبرير الاستقرائي والتخمين","المنطق","العبارات الشرطية","التبرير الاستنتاجي","المسلمات والبراهين الحرة","البرهان الجبري","إثبات علاقات بين القطع المستقيمة","إثبات علاقات بين الزوايا"]},
+{"name":"التوازي والتعامد","lessons":["المستقيمان والقاطع","الزوايا والمستقيمات المتوازية","إثبات توازي مستقيمين","ميل المستقيم","صيغ معادلة المستقيم","الأعمدة والمسافة"]},
+{"name":"المثلثات المتطابقة","lessons":["تصنيف المثلثات","زوايا المثلثات","المثلثات المتطابقة","إثبات التطابق SSS و SAS","إثبات التطابق ASA و AAS","المثلثات المتطابقة الضلعين والأضلاع","المثلثات والبرهان الإحداثي"]},
+{"name":"العلاقات في المثلث","lessons":["المنصفات في المثلث","القطع المتوسطة والارتفاعات","المتباينات في المثلث","البرهان غير المباشر","متباينة المثلث","المتباينات في مثلثين"]}
+],
+"questions":[
+[0,0,1,"ما الحد التالي: 2، 6، 18، 54، …؟",["162","108","72","216"],"كل حد يساوي السابق مضروبًا في 3، فيكون 54×3 = 162."],
+[0,0,2,"ما الحد التالي: 1، 4، 9، 16، …؟",["25","20","23","32"],"الحدود مربعات الأعداد 1، 2، 3، 4 فالتالي 5² = 25."],
+[0,0,3,"أي قيمة مثال مضاد للتخمين «n² ≥ n لكل عدد حقيقي n»؟",["0.5","1","0","−2"],"(0.5)² = 0.25 وهو أصغر من 0.5."],
+[0,1,1,"إذا كانت p صائبة و q خاطئة، فأي عبارة صائبة؟",["p ∨ q","p ∧ q","~p","~p ∧ q"],"عبارة الفصل «أو» تصيب إذا صابت إحدى العبارتين."],
+[0,1,2,"متى تكون p ∧ q صائبة؟",["إذا كانتا صائبتين","إذا صابت إحداهما","إذا كانتا خاطئتين","دائمًا"],"عبارة الوصل «و» تشترط صواب العبارتين."],
+[0,2,1,"ما عكس العبارة p → q؟",["q → p","~p → ~q","~q → ~p","p → ~q"],"العكس يبدّل الفرض والنتيجة."],
+[0,2,2,"أي عبارة تكافئ p → q منطقيًا؟",["~q → ~p","q → p","~p → ~q","q → ~p"],"المعاكس الإيجابي له نفس قيمة صواب العبارة الأصلية."],
+[0,2,3,"متى تكون p → q خاطئة؟",["p صائبة و q خاطئة","p خاطئة و q صائبة","كلتاهما خاطئة","كلتاهما صائبة"],"الشرطية تخطئ فقط عندما يتحقق الفرض ولا تتحقق النتيجة."],
+[0,3,2,"من p → q و q → r نستنتج p → r. ما اسم هذا القانون؟",["القياس المنطقي","الفصل المنطقي","المعاكس","التبرير الاستقرائي"],"قانون القياس المنطقي يربط عبارتين شرطيتين."],
+[0,3,1,"إذا كانت الزاوية قائمة فقياسها 90°. الزاوية A قائمة. ما الاستنتاج؟",["m∠A = 90°","m∠A < 90°","∠A حادة","لا استنتاج"],"قانون الفصل المنطقي: تحقق الفرض فتتحقق النتيجة."],
+[0,4,1,"كم مستقيمًا يمر بنقطتين مختلفتين؟",["واحد فقط","اثنان","عدد لا نهائي","لا يوجد"],"مسلمة: أي نقطتين يمر بهما مستقيم واحد فقط."],
+[0,4,2,"إذا تقاطع مستويان مختلفان، فإن تقاطعهما:",["مستقيم","نقطة","مستوى","قطعة مستقيمة"],"مسلمة تقاطع المستويين."],
+[0,5,1,"ما حل المعادلة 3x − 7 = 11؟",["6","4/3","18","−6"],"نضيف 7: 3x = 18، ثم نقسم على 3: x = 6."],
+[0,5,2,"إذا كان a = b و b = c فإن a = c. ما الخاصية؟",["التعدي","التماثل","الانعكاس","التوزيع"],"خاصية التعدي للمساواة."],
+[0,5,3,"ما حل 2(x + 3) = 5x − 9؟",["5","1","4","−5"],"2x + 6 = 5x − 9، إذن 15 = 3x، و x = 5."],
+[0,6,1,"B بين A و C، و AB = 5 و BC = 8. كم AC؟",["13","3","40","6.5"],"مسلمة جمع القطع: AC = AB + BC."],
+[0,6,3,"B بين A و C، و AB = 2x، و BC = x + 4، و AC = 19. كم AB؟",["10","5","9","15"],"2x + x + 4 = 19، إذن x = 5 و AB = 10."],
+[0,7,1,"زاويتان متكاملتان، قياس إحداهما 65°. كم الأخرى؟",["115°","25°","65°","295°"],"مجموع المتكاملتين 180°."],
+[0,7,2,"زاويتان متقابلتان بالرأس: 3x + 10 و 5x − 30. كم x؟",["20","25","10","40"],"المتقابلتان بالرأس متطابقتان: 3x + 10 = 5x − 30، إذن x = 20."],
+[0,7,3,"زاويتان متتامتان، إحداهما أربعة أمثال الأخرى. كم الصغرى؟",["18°","36°","22.5°","72°"],"x + 4x = 90، إذن x = 18°."],
+[0,0,1,"ما الحد التالي: 20، 17، 14، 11، …؟",["8","9","7","14"],"ننقص 3 كل مرة."],
+[0,0,2,"ما الحد التالي: 2، 3، 5، 8، 12، …؟",["17","16","18","20"],"الفروق 1، 2، 3، 4 ثم 5."],
+[0,0,3,"مجموع أي عددين فرديين هو دائمًا:",["عدد زوجي","عدد فردي","عدد أولي","مربع كامل"],"(2m+1)+(2n+1) = 2(m+n+1)."],
+[0,1,1,"إذا كانت p صائبة، فما قيمة ~p؟",["خاطئة","صائبة","لا يمكن تحديدها","صائبة وخاطئة"],"النفي يعكس قيمة الصواب."],
+[0,1,2,"أي عبارة مركبة صائبة؟",["5 عدد فردي أو 4 عدد أولي","5 عدد زوجي و 4 عدد زوجي","3 > 7 أو 2 > 9","6 عدد أولي و 2 عدد أولي"],"يكفي في «أو» صواب إحدى العبارتين."],
+[0,1,3,"كم صفًا في جدول الصواب لثلاث عبارات p و q و r؟",["8","6","3","9"],"عدد الصفوف 2³ = 8."],
+[0,2,1,"ما الفرض في: إذا كان العدد يقبل القسمة على 4 فهو زوجي؟",["العدد يقبل القسمة على 4","العدد زوجي","العدد فردي","العدد يقبل القسمة على 2"],"الفرض هو ما يلي «إذا»."],
+[0,2,2,"ما المعكوس للعبارة p → q؟",["~p → ~q","q → p","~q → ~p","p → ~q"],"المعكوس ينفي الفرض والنتيجة دون تبديل."],
+[0,3,2,"إذا ذاكر خالد ينجح. خالد نجح. ماذا نستنتج منطقيًا؟",["لا استنتاج مؤكد","خالد ذاكر","خالد لم يذاكر","كل ناجح ذاكر"],"تحقق النتيجة لا يضمن تحقق الفرض."],
+[0,3,3,"من: كل مربع مستطيل، وكل مستطيل متوازي أضلاع. نستنتج:",["كل مربع متوازي أضلاع","كل متوازي أضلاع مربع","كل مستطيل مربع","لا استنتاج"],"قانون القياس المنطقي."],
+[0,4,2,"ما أقل عدد من النقاط غير المستقيمة التي تحدد مستوى واحدًا؟",["3","2","4","1"],"أي ثلاث نقاط ليست على استقامة واحدة يمر بها مستوى واحد."],
+[0,4,3,"M منتصف AB. أي نتيجة صحيحة؟",["AM ≅ MB","AM = AB","MB = 2AB","AB ≅ AM"],"نظرية نقطة المنتصف."],
+[0,5,1,"من x + 5 = 12 نحصل على x = 7. ما الخاصية؟",["الطرح للمساواة","الضرب للمساواة","التعدي","الانعكاس"],"طرحنا 5 من الطرفين."],
+[0,5,2,"ما حل x/4 + 3 = 8؟",["20","44","5/4","11"],"x/4 = 5 ثم x = 20."],
+[0,6,2,"إذا كانت AB ≅ CD و CD ≅ EF فإن AB ≅ EF. ما الخاصية؟",["التعدي للتطابق","التماثل للتطابق","الانعكاس للتطابق","جمع القطع"],"خاصية التعدي."],
+[0,6,3,"M منتصف AB، و AM = 3x − 2، و MB = x + 8. كم AB؟",["26","13","5","10"],"3x−2 = x+8 فيكون x = 5 و AM = 13 و AB = 26."],
+[0,7,2,"زاويتان متجاورتان على مستقيم: 2x و 3x + 30. كم x؟",["30","12","36","60"],"5x + 30 = 180 فيكون x = 30."],
+[0,7,3,"زاوية تزيد على مكملتها بمقدار 40°. كم قياسها؟",["110°","70°","140°","65°"],"x − (180 − x) = 40 فيكون x = 110°."],
+[1,0,1,"المستقيمان المتخالفان هما مستقيمان:",["لا يتقاطعان ولا يقعان في مستوى واحد","متوازيان في مستوى واحد","متقاطعان","متعامدان"],"المتخالفان غير متقاطعين وغير مستويين."],
+[1,0,1,"الزاويتان المتبادلتان داخليًا تقعان:",["بين المستقيمين وفي جهتين مختلفتين من القاطع","خارج المستقيمين وفي جهة واحدة","بين المستقيمين وفي جهة واحدة","عند رأس واحد"],"«داخليًا» أي بين المستقيمين، و«متبادلتان» أي على جهتي القاطع."],
+[1,0,2,"في مكعب، كم حرفًا يخالف حرفًا معينًا؟",["4","3","2","8"],"من 11 حرفًا آخر: 3 توازيه و4 تقطعه، فيبقى 4 مخالفة."],
+[1,0,3,"قاطع يقطع مستقيمين. كم زوجًا من الزوايا المتناظرة ينتج؟",["4","2","8","6"],"لكل موقع من المواقع الأربعة زوج متناظر."],
+[1,1,1,"مستقيمان متوازيان وقاطع، إحدى زاويتين متناظرتين 72°. كم الأخرى؟",["72°","108°","18°","144°"],"المتناظرتان متطابقتان مع التوازي."],
+[1,1,2,"مع التوازي: زاويتان داخليتان متحالفتان إحداهما 65°. كم الأخرى؟",["115°","65°","25°","130°"],"المتحالفتان متكاملتان."],
+[1,1,2,"مع التوازي: متبادلتان داخليًا 4x − 5 و 3x + 20. كم x؟",["25","15","5","95"],"4x − 5 = 3x + 20 فيكون x = 25."],
+[1,1,3,"مع التوازي: متحالفتان 2x + 10 و 3x + 20. كم الصغرى؟",["70°","110°","30°","50°"],"5x + 30 = 180، x = 30، فالزاويتان 70° و110°."],
+[1,2,1,"قاطع يصنع زاويتين متناظرتين متطابقتين. ماذا نستنتج؟",["المستقيمان متوازيان","المستقيمان متعامدان","المستقيمان متخالفان","القاطع عمودي"],"عكس مسلمة الزاويتين المتناظرتين."],
+[1,2,2,"متحالفتان 120° و y°. ما قيمة y ليتوازى المستقيمان؟",["60","120","90","30"],"يلزم أن تكونا متكاملتين."],
+[1,2,2,"متبادلتان خارجيًا 5x و 80°. ما قيمة x ليتوازى المستقيمان؟",["16","20","80","10"],"5x = 80 فيكون x = 16."],
+[1,2,3,"في مستوى واحد: a ⟂ t و b ⟂ t. فإن:",["a ∥ b","a ⟂ b","a يقطع b","a ∥ t"],"العمودان على مستقيم واحد في المستوى متوازيان."],
+[1,3,1,"ما ميل المستقيم المار بـ (1, 2) و (3, 8)؟",["3","1/3","−3","5"],"(8−2)/(3−1) = 3."],
+[1,3,1,"ما ميل المستقيم الأفقي؟",["0","1","غير معرف","−1"],"لا يتغير y فالبسط صفر."],
+[1,3,2,"ما ميل العمودي على مستقيم ميله 2/5؟",["−5/2","5/2","−2/5","2/5"],"حاصل ضرب ميلي المتعامدين −1."],
+[1,3,3,"المستقيم المار بـ (2, k) و (6, 9) ميله 1.5. كم k؟",["3","15","6","−3"],"(9−k)/4 = 1.5 فيكون k = 3."],
+[1,4,1,"ما معادلة المستقيم الذي ميله 4 ومقطعه الصادي −1؟",["y = 4x − 1","y = −x + 4","y = 4x + 1","y = −4x − 1"],"الصيغة y = mx + b."],
+[1,4,2,"ما معادلة المستقيم المار بـ (2, 5) وميله −3؟",["y − 5 = −3(x − 2)","y + 5 = −3(x + 2)","y − 2 = −3(x − 5)","y − 5 = 3(x − 2)"],"صيغة الميل ونقطة: y − y₁ = m(x − x₁)."],
+[1,4,2,"ما المقطع الصادي للمستقيم 2x + 3y = 12؟",["4","6","12","−2/3"],"عند x = 0: y = 4."],
+[1,4,3,"ما معادلة الموازي لـ y = 2x + 1 والمار بـ (3, 4)؟",["y = 2x − 2","y = 2x + 4","y = −0.5x + 5.5","y = 2x + 2"],"الميل 2، و 4 = 6 + b فيكون b = −2."],
+[1,5,1,"ما المسافة بين النقطة (3, 7) والمستقيم y = 2؟",["5","9","3","7"],"المسافة الرأسية |7 − 2| = 5."],
+[1,5,2,"ما المسافة بين المستقيمين x = −2 و x = 5؟",["7","3","10","5"],"|5 − (−2)| = 7."],
+[1,5,3,"ما المسافة بين النقطة (0, 0) والمستقيم y = −x + 4؟",["2√2","4","√2","4√2"],"العمودي y = x يقطعه في (2, 2)، والمسافة √8 = 2√2."],
+[1,5,3,"ما المسافة بين y = x و y = x + 6؟",["3√2","6","6√2","3"],"العمودي y = −x يقطع الثاني في (−3, 3)، والمسافة √18 = 3√2."],
+[2,0,1,"مثلث زواياه 30°، 40°، 110°. ما تصنيفه؟",["منفرج الزاوية","حاد الزوايا","قائم الزاوية","متطابق الزوايا"],"فيه زاوية أكبر من 90°."],
+[2,0,2,"أضلاع مثلث 5، 5، 8. ما تصنيفه بحسب الأضلاع؟",["متطابق الضلعين","متطابق الأضلاع","مختلف الأضلاع","قائم الزاوية"],"فيه ضلعان متطابقان."],
+[2,0,3,"مثلث متطابق الأضلاع، ضلعان منه 2x + 1 و 3x − 4. ما طول ضلعه؟",["11","5","9","33"],"2x + 1 = 3x − 4، x = 5، الضلع 11."],
+[2,1,1,"زاويتان في مثلث 50° و 60°. كم الثالثة؟",["70°","110°","80°","250°"],"مجموع زوايا المثلث 180°."],
+[2,1,2,"زاوية خارجية 120°، وإحدى الداخليتين البعيدتين 45°. كم الأخرى؟",["75°","60°","15°","165°"],"الخارجية تساوي مجموع البعيدتين."],
+[2,1,3,"زوايا مثلث بنسبة 2 : 3 : 4. كم الكبرى؟",["80°","90°","60°","100°"],"9x = 180، x = 20، الكبرى 80°."],
+[2,2,1,"△ABC ≅ △DEF. الزاوية B تناظر:",["E","D","F","A"],"ترتيب الرؤوس يحدد التناظر."],
+[2,2,2,"△ABC ≅ △XYZ، و m∠A = 40°، m∠Y = 75°. كم m∠C؟",["65°","75°","40°","115°"],"∠B = ∠Y = 75°، فتكون ∠C = 65°."],
+[2,3,1,"ثلاثة أضلاع تطابق نظائرها. ما حالة التطابق؟",["SSS","SAS","ASA","AAS"],"تطابق الأضلاع الثلاثة."],
+[2,3,2,"في SAS، أين تقع الزاوية المتطابقة؟",["محصورة بين الضلعين","مقابلة لأحد الضلعين","في أي موضع","قائمة دائمًا"],"يجب أن تكون الزاوية محصورة."],
+[2,3,3,"AB ≅ CB، و D منتصف AC. لماذا △ABD ≅ △CBD؟",["SSS","ASA","AAS","AAA"],"AB ≅ CB و AD ≅ CD و BD مشترك."],
+[2,4,1,"زاويتان والضلع المحصور بينهما. ما الحالة؟",["ASA","AAS","SAS","SSS"],"الضلع بين الزاويتين."],
+[2,4,2,"أي مما يلي لا يثبت تطابق مثلثين؟",["AAA","AAS","ASA","SSS"],"تطابق الزوايا وحدها لا يحدد الأطوال."],
+[2,4,3,"∠A ≅ ∠D، ∠B ≅ ∠E، BC ≅ EF. ما الحالة؟",["AAS","ASA","SAS","SSS"],"BC ليس محصورًا بين A و B."],
+[2,5,1,"مثلث متطابق الضلعين زاوية رأسه 40°. كم زاوية القاعدة؟",["70°","40°","140°","50°"],"(180 − 40) ÷ 2 = 70°."],
+[2,5,2,"كم قياس كل زاوية في المثلث المتطابق الأضلاع؟",["60°","45°","90°","30°"],"180 ÷ 3 = 60°."],
+[2,5,3,"مثلث متطابق الضلعين زاوية قاعدته (2x + 5)° وزاوية رأسه (x + 20)°. كم x؟",["30","15","25","50"],"2(2x+5) + x + 20 = 180، 5x = 150، x = 30."],
+[2,6,1,"ما منتصف القطعة بين (0, 0) و (2a, 0)؟",["(a, 0)","(2a, 0)","(0, a)","(a, a)"],"متوسط الإحداثيين."],
+[2,6,2,"مثلث متطابق الضلعين قاعدته من (0, 0) إلى (2a, 0) وارتفاعه b. ما رأسه الثالث؟",["(a, b)","(2a, b)","(0, b)","(b, a)"],"الرأس فوق منتصف القاعدة."],
+[2,6,3,"رؤوس مثلث (0,0) و (6,0) و (0,8). ما محيطه؟",["24","14","48","20"],"الوتر √(36+64) = 10، والمحيط 24."],
+[3,0,1,"نقطة على العمود المنصف لقطعة تكون:",["على بعدين متساويين من طرفيها","منتصف القطعة دائمًا","أقرب إلى أحد الطرفين","على امتداد القطعة"],"نظرية العمود المنصف."],
+[3,0,2,"ما نقطة تلاقي منصفات زوايا المثلث؟",["مركز الدائرة الداخلية","مركز الدائرة الخارجية","مركز الثقل","ملتقى الارتفاعات"],"وهي على أبعاد متساوية من الأضلاع."],
+[3,0,3,"P على منصف زاوية، وبعداها عن ضلعيها 3x + 2 و 5x − 8. كم البعد؟",["17","5","15","23"],"3x+2 = 5x−8، x = 5، البعد 17."],
+[3,1,1,"ما نقطة تلاقي القطع المتوسطة؟",["مركز المثلث","مركز الدائرة الداخلية","ملتقى الارتفاعات","مركز الدائرة الخارجية"],"ويسمى مركز ثقل المثلث."],
+[3,1,2,"طول قطعة متوسطة 12. كم بعد المركز عن الرأس؟",["8","4","6","9"],"البعد ثلثا القطعة."],
+[3,1,3,"رؤوس مثلث (0,0) و (6,0) و (3,9). ما مركزه؟",["(3, 3)","(3, 4.5)","(4.5, 3)","(3, 6)"],"متوسط الإحداثيات الثلاثة."],
+[3,2,1,"أكبر زاوية في المثلث تقابل:",["أطول ضلع","أقصر ضلع","الضلع الأوسط","أي ضلع"],"الأكبر يقابل الأطول."],
+[3,2,2,"في △ABC: AB = 7، BC = 4، AC = 9. ما أكبر زاوية؟",["∠B","∠A","∠C","متساوية"],"∠B تقابل AC الأطول."],
+[3,3,1,"أول خطوة في البرهان غير المباشر:",["افتراض أن النتيجة خاطئة","افتراض أن النتيجة صحيحة","رسم جدول صواب","إثبات تطابق مثلثين"],"ثم نصل إلى تناقض."],
+[3,3,2,"لإثبات x > 5 برهانًا غير مباشر نفترض:",["x ≤ 5","x < 5","x = 5","x ≥ 5"],"نفي «أكبر من» هو «أصغر من أو يساوي»."],
+[3,4,1,"أي أطوال تكوّن مثلثًا؟",["4، 5، 6","2، 3، 5","1، 4، 8","3، 3، 7"],"مجموع كل ضلعين أكبر من الثالث."],
+[3,4,2,"ضلعان 6 و 10. ما مدى الضلع الثالث x؟",["4 < x < 16","6 < x < 10","4 ≤ x ≤ 16","0 < x < 16"],"بين الفرق والمجموع."],
+[3,4,3,"ضلعان 5 و 9. كم عددًا صحيحًا يصلح للضلع الثالث؟",["9","10","8","13"],"4 < x < 14: الأعداد من 5 إلى 13 وعددها 9."],
+[3,5,1,"مثلثان فيهما ضلعان متطابقان، والزاوية المحصورة في الأول أكبر. فالضلع الثالث في الأول:",["أطول","أقصر","مساوٍ","لا يمكن المقارنة"],"متباينة SAS."],
+[3,5,2,"ضلعان متطابقان، والضلع الثالث 8 في الأول و6 في الثاني. الزاوية المحصورة في الأول:",["أكبر","أصغر","مساوية","قائمة دائمًا"],"عكس متباينة SAS."],
+[3,5,3,"ضلعان متطابقان، الزاويتان المحصورتان (2x)° و 50°، والضلع المقابل لـ (2x)° أطول. ما مدى x؟",["25 < x < 90","x < 25","x > 50","0 < x < 25"],"50 < 2x < 180."],
+[0, 2, 2, "متى تكون العبارة الشرطية الثنائية p ↔ q صائبة؟", ["إذا كان لـ p و q قيمة الصواب نفسها", "إذا كانت p صائبة فقط", "إذا اختلفت قيمتاهما", "دائمًا"], "الثنائية تعني p → q و q → p معًا."],
+[1, 5, 3, "ما معادلة العمود المنصف للقطعة من (0,0) إلى (4,2)؟", ["y = −2x + 5", "y = 2x − 3", "y = 0.5x", "y = −2x + 4"], "المنتصف (2,1) وميل العمودي −2."],
+[2, 4, 2, "مثلثان قائمان تطابق فيهما الوتر وأحد الساقين. ما الحالة؟", ["HL (وتر وساق)", "AAA", "SSA لأي مثلث", "ASA"], "حالة خاصة بالمثلثات القائمة."],
+[3, 0, 2, "رؤوس مثلث قائم (0,0) و (6,0) و (0,8). ما مركز الدائرة الخارجية؟", ["(3, 4)", "(0, 0)", "(2, 2)", "(6, 8)"], "في المثلث القائم هو منتصف الوتر."],
+[3, 1, 1, "ما نقطة تلاقي ارتفاعات المثلث؟", ["ملتقى الارتفاعات", "مركز الدائرة الداخلية", "مركز المثلث", "مركز الدائرة الخارجية"], "هذا هو اسمها."],
+[3, 1, 3, "أين يقع ملتقى ارتفاعات المثلث القائم؟", ["عند رأس الزاوية القائمة", "عند منتصف الوتر", "خارج المثلث", "داخل المثلث بعيدًا عن الأضلاع"], "الساقان ارتفاعان ويلتقيان في رأس القائمة."],
+[3, 2, 2, "زاوية خارجية للمثلث تكون دائمًا:", ["أكبر من كل من الداخليتين البعيدتين", "أصغر من الداخليتين البعيدتين", "مساوية للداخلية المجاورة", "منفرجة"], "متباينة الزاوية الخارجية."]
+]}
+</script>
+<script>
+window.EN=window.EN||[];
+EN.push({u:1,name:'Unit 1: Big Changes',q:[
+// 0 Grammar
+[0,1,"Water ___ at 100°C.",["boils","is boiling","boiled","has boil"],"المضارع البسيط للحقائق."],
+[0,1,"Please be quiet. The baby ___.",["is sleeping","sleeps","sleep","has slept yesterday"],"المضارع المستمر لحدث يجري الآن."],
+[0,1,"My father ___ to work by car every day.",["drives","is driving","drive","driving"],"العادة المتكررة: مضارع بسيط مع s للمفرد الغائب."],
+[0,2,"Sami lives in Jeddah, but this month he ___ with his uncle in Abha.",["is staying","stays","stay","stayed last year"],"الموقف المؤقت: مضارع مستمر."],
+[0,2,"We ___ Riyadh in 2019.",["visited","have visited","visit","are visiting"],"وقت ماضٍ محدد (in 2019): ماضٍ بسيط."],
+[0,2,"Huda ___ in this school since 2021.",["has studied","studied","studies","is study"],"حدث بدأ في الماضي ومستمر: مضارع تام مع since."],
+[0,2,"Which sentence is correct?",["I have never been to Japan.","I have never went to Japan.","I never have being to Japan.","I has never been to Japan."],"المضارع التام: have + التصريف الثالث."],
+[0,3,"Find the correct version of: \"Did you saw the museum?\"",["Did you see the museum?","Did you seen the museum?","Do you saw the museum?","Have you saw the museum?"],"بعد did يأتي الفعل المجرد."],
+[0,3,"I ___ my keys, so I can't open the door now.",["have lost","lost last week","lose","was losing"],"أثر الحدث مستمر الآن: مضارع تام."],
+[0,3,"Which sentence describes a developing situation?",["The city is getting bigger.","The city has a museum.","The city was built long ago.","The city lies on the coast."],"المضارع المستمر للأوضاع المتغيرة."],
+// 1 Form, Meaning and Function
+[1,1,"They ___ TV last night.",["watched","watch","have watched","watching"],"last night يدل على الماضي البسيط."],
+[1,1,"___ you go to school yesterday?",["Did","Do","Were","Have"],"سؤال الماضي البسيط يبدأ بـ Did."],
+[1,1,"\"Did she call?\" \"No, she ___.\"",["didn't","wasn't","doesn't","hasn't"],"الإجابة القصيرة بنفس الفعل المساعد."],
+[1,2,"I ___ dinner when the phone rang.",["was cooking","cooked","am cooking","cook"],"حدث طويل قطعه حدث قصير: was + ing."],
+[1,2,"The students were reading when the teacher ___.",["arrived","was arriving","arrives","has arrived"],"الحدث القصير المقاطع في الماضي البسيط."],
+[1,2,"___ they playing football at five o'clock?",["Were","Was","Did","Are"],"مع they نستخدم were."],
+[1,2,"Which verb is NOT usually used in the progressive?",["want","walk","study","wait"],"أفعال مثل want و like لا تستخدم عادة في المستمر."],
+[1,3,"Which sentence means the rain began during the game?",["We were playing when it started to rain.","We played after it had stopped raining.","It was raining, so we didn't play.","We will play when it rains."],"اللعب مستمر ثم قاطعه المطر."],
+[1,3,"Choose the correct sentence.",["While I was walking, I saw an accident.","While I walking, I saw an accident.","While I was walk, I seen an accident.","While I am walking, I saw an accident."],"الماضي المستمر: was + verb-ing."],
+// 2 Vocabulary
+[2,1,"'affect' means:",["to produce a change","to set up","to send into space","to accept as part of life"],"affect = يؤثر على."],
+[2,1,"The company will ___ a new satellite next month.",["launch","affect","host","regain"],"launch = يطلق."],
+[2,2,"Which word is closest to 'establish'?",["set up","destroy","leave","forget"],"establish = يؤسس."],
+[2,2,"We often take clean water ___.",["for granted","in fact","by the way","into space"],"take for granted = يعتبره أمرًا مسلّمًا به."],
+[2,2,"Which city will ___ the games?",["host","launch","gain","fit"],"host = يستضيف."],
+[2,2,"A 'thriving' economy is:",["prosperous","weak","unknown","closed"],"thriving = مزدهر."],
+[2,2,"The opposite of 'transparent' here is:",["secretive","honest","open","clear"],"transparent = شفاف، وضده secretive = كتوم."],
+[2,3,"'diversify' the economy means to:",["make it more varied","make it smaller","move it abroad","keep it the same"],"diversify = ينوّع."],
+[2,3,"'enormous' is a/an ___.",["adjective","noun","verb","adverb"],"enormous = ضخم، وهي صفة."],
+[2,3,"'unification' is the noun from:",["unify","unique","university","uniform"],"unification = توحيد، من unify = يوحّد."],
+// 3 Real Talk
+[3,1,"'fit in' means:",["be part of a group","leave a place","wear new clothes","ask a question"],"fit in = ينسجم مع المجموعة."],
+[3,1,"You want to start a new topic. You say:",["By the way, …","Fit in, …","You're welcome, …","Same here, …"],"By the way = بالمناسبة."],
+[3,2,"\"I'm not from here. ___, I arrived only yesterday.\"",["In fact","By the way of","Fit in","For granted"],"In fact = في الواقع، لإضافة معلومة."],
+[3,2,"\"Why can you work here?\" \"___, my mother is a citizen.\"",["You see","By the way","Fit in","Never mind"],"You see تقدم توضيحًا."],
+[3,3,"\"How do you like your new school?\" Which reply uses 'fit in' correctly?",["It took a while, but I fit in now.","I fit in the school yesterday at it.","By the way, I am fit in of it.","I fit in to my homework."],"أي صرت جزءًا من المجموعة."],
+[3,3,"A: That was a great lesson. B: Yes. ___, did you bring my book?",["By the way","In fact","You see","Fit in"],"انتقال لموضوع جديد."],
+// 4 After Reading
+[4,1,"When was the Kingdom of Saudi Arabia officially established?",["1932","1902","1971","1957"],"نص التوحيد: 23 سبتمبر 1932."],
+[4,1,"How many sheikhdoms form the UAE?",["Seven","Ten","Five","Six"],"أول جملة في نص الإمارات."],
+[4,1,"Who was the first person to walk on the moon?",["Neil Armstrong","Sultan bin Salman","Tim Berners-Lee","King Abdulaziz"],"نص سباق الفضاء."],
+[4,2,"True or False: Sputnik 1 was launched by the Americans.",["False, by the Russians","True, in 1957","True, in 1969","False, by the UAE"],"النص ينسبه للروس."],
+[4,2,"The main idea of 'How the Internet has changed the world' is that the Internet:",["changed communication, information and learning","is used only by the military","replaced all universities","was created in 1932"],"الفقرات الأخيرة تعدد هذه المجالات."],
+[4,2,"In the Internet text, \"They changed the name\": 'They' refers to:",["the creators of the system","the websites","the students at home","the governments"],"يعود على العالمين اللذين أنشآ النظام."],
+[4,3,"In the Vision text, the second pillar is about:",["becoming a center for global business","the Two Holy Mosques","space travel","learning languages"],"فقرة The second pillar."],
+[4,3,"From the Vision text, we can infer the economy should:",["rely on more than natural resources","depend only on oil","stop foreign investment","serve large companies only"],"يذكر تنويع الاقتصاد وأن الثروة الحقيقية ليست الموارد فقط."],
+[4,3,"Why can Saud work legally in Germany?",["He has a German passport.","He was born in Berlin.","He studied in Leipzig.","His company is from Dubai."],"المحادثة: الجواز بسبب جديه."],
+// short answers
+[0,2,null,"Write two sentences about yourself: one with the simple present and one with the present progressive.","مثال: I study at a high school. I am answering a question now.\nالأولى لحقيقة أو عادة، والثانية لما يحدث الآن."],
+[1,3,null,"Join with 'when': I / walk home. It / start to rain.","I was walking home when it started to rain."],
+[2,2,null,"Use 'take for granted' in a sentence of your own.","مثال: We shouldn't take our health for granted."],
+[3,2,null,"Write a two-line dialogue using 'By the way'.","مثال: A: The exam was easy.\nB: Yes. By the way, where is your brother?"],
+[4,3,null,"Name two changes the Internet brought, according to the text.","مثل: التواصل عبر البريد والمكالمات، والتعلم عن بعد، وسهولة الوصول للمعلومات."],
+[2, 2, "A country's money from selling oil is called oil ___.", ["revenue", "garrison", "federation", "satellite"], "revenue = إيرادات."],
+[2, 2, "'vibrant' means:", ["strong and active", "quiet", "weak", "old"], "vibrant = نابض بالحيوية."],
+[2, 2, "'hub' means:", ["a center", "an end", "a border", "a wall"], "hub = مركز."],
+[2, 2, "'We lost touch with our relatives' means:", ["we no longer contact them", "we visit them often", "we live with them", "we touched them"], "lose touch = ينقطع التواصل."],
+[1, 2, "They ___ when the phone rang; they were awake.", ["weren't sleeping", "didn't slept", "weren't sleep", "not sleeping"], "نفي الماضي المستمر."]
+]});
+
+</script><script>
+window.EN=window.EN||[];EN.push({u:2,name:'Unit 2: Careers',q:[
+[0,1,"She ___ for two hours, and she is still at it.",["has been reading","reads","read","is read"],"حدث مستمر: have/has been + ing."],
+[0,1,"I ___ three English teachers so far.",["have had","have been having","am having","has had"],"ذكر العدد: مضارع تام بسيط."],
+[0,2,"How long ___ for this company?",["have you been working","are you work","do you been working","you have worked"],"سؤال المدة: How long + have + you + been + ing."],
+[0,2,"He is good at ___ problems.",["solving","solve","to solve","solved"],"بعد حرف الجر يأتي gerund."],
+[0,2,"They are interested ___ working outdoors.",["in","at","on","for"],"interested in."],
+[0,3,"Which sentence is correct?",["I've written five emails today.","I've been writing five emails today.","I writing five emails today.","I've been write five emails today."],"العدد المنجز يأتي مع التام البسيط."],
+[0,3,"His clothes are covered in paint because he ___ the house.",["has been painting","paints","is going to paint","has been paint"],"أثر نشاط كان مستمرًا: التام المستمر."],
+[1,1,"My uncle ___ in a hospital.",["works","work","working","have worked yesterday"],"مع he/she نضيف s."],
+[1,1,"The school day starts ___ seven o'clock.",["at","on","in","of"],"at مع الساعة."],
+[1,1,"A person ___ designs buildings is an architect.",["who","which","where","what"],"who للأشخاص."],
+[1,2,"The phone ___ I bought last week is very fast.",["that","who","where","whose"],"that للأشياء."],
+[1,2,"\"What do you do?\" The best answer is:",["I'm a salesperson.","I'm reading now.","I'm fine, thanks.","I do it tomorrow."],"السؤال عن المهنة."],
+[1,2,"Ali was studying ___ his sister was cooking.",["while","during","for","since"],"while لحدثين متزامنين."],
+[1,3,"Join: \"The man is my boss. He called you.\"",["The man who called you is my boss.","The man which called you is my boss.","The man who he called you is my boss.","The man called you who is my boss."],"who تحل محل الضمير He."],
+[2,1,"Someone you can always depend on is ___.",["reliable","sociable","miniature","sterile"],"reliable = موثوق."],
+[2,1,"A very small model is a ___ model.",["miniature","actual-size","permanent","flexible"],"miniature = مصغّر."],
+[2,2,"The synonym of 'flexibility' in the qualities list is:",["adaptability","honesty","initiative","integrity"],"flexibility = المرونة."],
+[2,2,"'integrity' is closest in meaning to:",["honesty","creativity","speed","salary"],"integrity = النزاهة."],
+[2,2,"I'm tired of the daily ___: the same boring work.",["grind","input","intern","ruins"],"daily grind = الروتين الممل."],
+[2,3,"'sterile surroundings' are places that are:",["completely clean","very noisy","outdoors","crowded"],"sterile = معقّم."],
+[2,3,"'painstaking' work needs:",["great care and effort","no attention","only money","a loud voice"],"painstaking = دقيق ومتعب."],
+[3,1,"'bored to death' means:",["very bored","very busy","very afraid","very tired of walking"],"ملل شديد."],
+[3,2,"I wanted to quit, but my father ___.",["talked me out of it","talked it into me out","bored me to it","luckily me"],"talk someone out of it = يقنعه بالعدول."],
+[3,2,"\"I almost missed the interview. ___, the bus was on time.\"",["Luckily","Day in","Bored","No kidding of"],"Luckily = لحسن الحظ."],
+[3,3,"Which situation is 'day in and day out'?",["He does the same tasks every single day.","He travels somewhere new each week.","He worked only one day.","He changes jobs often."],"تكرار النمط نفسه."],
+[4,1,"What is Matthew Duval's job?",["Food scientist","Car sculptor","Animator","Reporter"],"يعمل لدى شركة آيس كريم."],
+[4,2,"True or False: Salim planned to be an artist.",["True","False, an engineer","False, a driver","False, a chef"],"درس الفن ثم صار نحاتًا للسيارات."],
+[4,2,"Why does Matthew keep searching for new combinations?",["To keep products fresh and interesting","To design new cars","To get a new degree","To stop tasting food"],"نص Food Scientist."],
+[4,2,"Which intern must cope with certain temperatures?",["Engineering intern","Media intern","Archaeological intern","None of them"],"إعلان الهندسة البيئية."],
+[4,3,"Khaled changed his mind about being a dentist. We can infer he:",["dislikes working in a small closed space","hates talking to people","never went to work","wants to repair watches"],"تخيله للغرفة بين أربعة جدران."],
+[0,2,null,"Write one sentence with the present perfect progressive and one with the present perfect simple.","I have been studying English for three years. I have read two stories."],
+[2,2,null,"Name two qualities a TV reporter needs.","مثل: confident, good at speaking in public."],
+[4,3,null,"Why is archaeology work described as hard? Answer from the text.","لأن المتدرب يحفر ببطء وعناية لكشف مبانٍ مدفونة منذ قرون."],
+[1, 2, "___ does your uncle do? He's a writer.", ["What", "Where", "Who", "When"], "السؤال عن المهنة."],
+[1, 2, "He doesn't work ___ the weekend.", ["on", "at night in", "in", "of"], "on مع the weekend."],
+[2, 2, "An 'outgoing' person is:", ["friendly and sociable", "always outside", "leaving a job", "shy"], "outgoing = اجتماعي."],
+[2, 2, "Engineers build by reading ___.", ["blueprints", "ruins", "lava", "grinds"], "blueprints = المخططات."],
+[0, 2, "She's not very good ___ in public.", ["at speaking", "in speak", "at speak", "for speaking to"], "good at + gerund."]
+]});
+
+</script><script>
+window.EN=window.EN||[];EN.push({u:3,name:'Unit 3: What Will Be, Will Be',q:[
+[0,1,"I think people ___ on other planets one day.",["will live","lived","living","will to live"],"التنبؤ: will + المجرد."],
+[0,1,"We've booked the hotel. We ___ spend August in Abha.",["are going to","will to","going","are go to"],"خطة مقررة: be going to."],
+[0,2,"\"We don't have any milk.\" \"I ___ some from the store.\"",["'ll get","'m getting yesterday","got","get to"],"قرار لحظة الكلام: will."],
+[0,2,"At this time tomorrow, I ___ in the sea.",["will be swimming","will swimming","am swim","swam"],"المستقبل المستمر: will be + ing."],
+[0,2,"___ you be working on Friday?",["Will","Do","Have","Did"],"سؤال المستقبل المستمر."],
+[0,3,"Which sentence shows uncertainty?",["Maybe I'll go to Najran.","I'm going to fly on Monday; I have the ticket.","The sun rises in the east.","I went to Najran."],"will مع maybe للشك."],
+[0,3,"Choose the correct sentence.",["They aren't going to control us.","They don't going to control us.","They won't to control us.","They aren't go to control us."],"نفي be going to."],
+[1,1,"Our flight ___ tonight; we already have tickets.",["is leaving","leaves yesterday","has left","was leaving"],"المضارع المستمر لترتيب مستقبلي."],
+[1,1,"You are from Riyadh, ___?",["aren't you","don't you","are you","isn't it"],"جملة مثبتة: ذيل منفي بنفس المساعد."],
+[1,2,"It doesn't usually rain in summer, ___?",["does it","doesn't it","is it","will it"],"جملة منفية: ذيل مثبت."],
+[1,2,"Global warming will melt the ice, ___?",["won't it","will it","doesn't it","isn't it"],"ذيل will المنفي won't."],
+[1,2,"Why ___ we design a robot?",["don't","not","aren't","haven't"],"Why don't we للاقتراح."],
+[1,2,"How about ___ a time capsule?",["making","make","to made","made"],"How about + ing."],
+[1,3,"Which is a suitable reply to \"Let's look for the treasure\"?",["We can't. We don't have a map.","Yes, I did.","It usually snows.","So do you."],"رد على اقتراح."],
+[2,1,"'obsolete' means:",["outdated","modern","expensive","complete"],"obsolete = عفا عليه الزمن."],
+[2,1,"'to witness' an event means to:",["see it happen","cancel it","forget it","pay for it"],"witness = يشهد."],
+[2,2,"People began to ___ outside the courthouse.",["gather","withstand","unearth","monitor"],"gather = يتجمع."],
+[2,2,"The opposite of 'bury' is:",["unearth","hide","cover","contain"],"unearth = يستخرج من الأرض."],
+[2,3,"A 'visionary' is someone who:",["imagines the future well","sees only the past","repairs glasses","sells cars"],"visionary = صاحب رؤية."],
+[2,3,"A vault built to 'withstand' water should:",["resist it","collect it","boil it","sell it"],"withstand = يقاوم."],
+[3,1,"\"Can you tell us about the new home?\" \"___.\"",["Certainly","No kidding?","Luckily","Bored to death"],"Certainly = بالتأكيد."],
+[3,2,"\"The house can cook dinner.\" \"___ That's amazing!\"",["No kidding?","Certainly?","You see.","Day in."],"No kidding? للتعبير عن الدهشة."],
+[4,1,"In which city was the car buried?",["Tulsa","Denver","Paris","Englewood"],"أمام محكمة تلسا، Oklahoma."],
+[4,2,"Why was gasoline included?",["In case fuel was no longer available","To clean the car","As a prize","To protect it from water"],"الفقرة الثانية."],
+[4,2,"What damaged the car?",["Moisture","Fire","An accident","Sunlight"],"القبو لم يحمِه من الرطوبة."],
+[4,2,"In Verne's novels, what traveled under the sea?",["A submarine shaped like a whale","A high-speed train","A rocket","A glass car"],"نص A Vision of the Future."],
+[4,3,"\"I'll never be alive,\" said Teddy. He meant that he:",["might not live until the car was opened","disliked the car","was leaving Tulsa","had won the raffle"],"الفتح بعد 50 سنة."],
+[4,3,"In the intelligent home, why won't you need a key?",["The system recognizes your fingerprint.","The door is always open.","A robot has the only key.","You call the refrigerator."],"محادثة المهندس."],
+[0,2,null,"Write two predictions about schools: one with will and one with be going to.","Students will use tablets. Schools are going to have robots."],
+[1,3,null,"Make a suggestion to a friend and write a suitable reply.","How about visiting the museum? — Great idea! Let's do it."],
+[4,3,null,"Name two items that were in good condition when the capsule was opened.","a U.S. flag and some historical documents."],
+[1, 2, "Omar ___ in Riyadh and works for a computer company.", ["lives", "is live", "living", "live"], "حقيقة دائمة: مضارع بسيط."],
+[1, 2, "He ___ an exhibit at the science center this month.", ["is creating", "creates yesterday", "create", "has create"], "موقف مؤقت: مضارع مستمر."],
+[2, 2, "A very tall modern building is a ___.", ["skyscraper", "submarine", "vault", "capsule"], "skyscraper = ناطحة سحاب."],
+[2, 2, "'ventilation' is about:", ["moving fresh air", "lighting", "security", "music"], "ventilation = التهوية."],
+[0, 2, "By the year 3000, people ___ to the age of 120.", ["will be living", "are live", "lived", "will living"], "المستقبل المستمر."]
+]});
+
+</script><script>
+window.EN=window.EN||[];EN.push({u:4,name:'Unit 4: The Art of Advertising',q:[
+[0,1,"This car ___ in Japan.",["is made","makes","is making","made"],"المبني للمجهول: be + التصريف الثالث."],
+[0,1,"This bag is ___ than that one.",["cheaper","cheapest","more cheap","the cheaper of all"],"مقارنة صفة قصيرة: er + than."],
+[0,2,"Our products ___ by travelers for years.",["have been used","have used","are using","has been used"],"مضارع تام مبني للمجهول مع جمع."],
+[0,2,"A cleaner engine ___ in the future.",["will be produced","will produce","was produced","is producing"],"المستقبل المجهول: will be + p.p."],
+[0,2,"It is the ___ watch in the shop.",["most expensive","more expensive","expensivest","as expensive"],"التفضيل للصفة الطويلة: the most."],
+[0,2,"A fold-up bike is not as ___ as a regular bike.",["bulky","bulkier","bulkiest","more bulky"],"as + الصفة + as."],
+[0,3,"Passive of \"Karl Benz made the first car\":",["The first car was made by Karl Benz.","The first car is made by Karl Benz.","The first car has made by Karl Benz.","Karl Benz was made by the first car."],"نحافظ على الزمن الماضي."],
+[0,3,"This fragrance ___ like roses.",["smells","looks","sounds","hears"],"للعطر نستخدم smell like."],
+[1,1,"___ shoes over there are mine.",["Those","This","That","These"],"جمع بعيد: those."],
+[1,1,"\"Whose phone is this?\" \"It's ___.\"",["hers","her","she","she's"],"ضمير ملكية لا يتبعه اسم."],
+[1,1,"She ate ___ apple.",["an","a","these","those"],"an قبل صوت متحرك."],
+[1,2,"This jacket is ___ small for me.",["too","enough","very much of","as"],"too قبل الصفة."],
+[1,2,"The shoes are not big ___.",["enough","too","so","as"],"enough بعد الصفة."],
+[1,2,"\"Which boots do you like?\" \"The leather ___.\"",["ones","one","it","them"],"ones للجمع."],
+[1,2,"Which is an imperative?",["Try our new juice.","You tried our juice.","We are trying juice.","Did you try it?"],"الأمر يبدأ بالفعل المجرد."],
+[2,1,"A 'portable' bike is easy to ___.",["carry","break","paint","sell"],"portable = سهل الحمل."],
+[2,2,"'bulky' means:",["large and hard to carry","light and small","very cheap","very old"],"bulky = ضخم."],
+[2,2,"'inconceivable' means:",["impossible to imagine","easy to believe","not expensive","very common"],"inconceivable = لا يمكن تخيله."],
+[2,2,"A 'status symbol' shows:",["high social standing","a bank's address","a traffic rule","bad health"],"status symbol = رمز المكانة."],
+[2,3,"To 'revolutionize' payment is to:",["change it greatly","stop it completely","copy it","delay it"],"revolutionize = يحدث ثورة في."],
+[2,3,"A 'franchise' in the credit card text is:",["a branch of a company","a French dish","a dinner table","a wallet"],"franchise = فرع أو امتياز تجاري."],
+[3,1,"\"What are you up to?\" means:",["What are you doing now?","How tall are you?","Where were you born?","What is the price?"],"سؤال عما تفعله الآن."],
+[3,2,"\"___ is that thing on your head?\"",["What on earth","What are you up","Whose ones","How enough"],"What on earth للتعجب."],
+[3,3,"A friend asks \"What are you up to?\" The best reply is:",["I'm fixing my alarm clock.","I'm up to the third floor yesterday.","Yes, I am.","It's mine."],"نجيب بالنشاط الحالي."],
+[4,1,"Who forgot his wallet at dinner in 1949?",["Frank McNamara","Karl von Drais","Kirkpatrick MacMillan","Omar"],"قصة First Supper."],
+[4,2,"Where were bicycles invented, according to the text?",["France","Germany","Scotland","Italy"],"فرنسا في تسعينيات القرن 18."],
+[4,2,"True or False: the first bikes had pedals.",["False, pedals came in 1839","True, from the 1790s","True, since 1817","False, pedals came in 1957"],"نص الدراجات."],
+[4,2,"Which was the first airline to accept the Diner's Club Card?",["Western Airlines","American Express","Visa","Forbes"],"عام 1955."],
+[4,3,"Why did the first bikes have large front wheels?",["People thought bigger wheels meant more speed.","To carry suitcases","To fold easily","Because pedals were heavy"],"آخر جملة في النص."],
+[4,3,"Why does Omar use the flying alarm?",["To remember meetings when busy","To play games","To wake his assistant","To charge batteries"],"ليس لديه مساعد."],
+[0,2,null,"Change to passive: People speak English all over the world.","English is spoken all over the world."],
+[1,2,null,"Write an advertising slogan using an imperative.","Drink Fresh and feel great!"],
+[4,2,null,"Why was McNamara embarrassed?","He had left his wallet in his other suit."],
+[2, 2, "To 'customize' a car is to:", ["change it to suit the buyer", "sell it quickly", "wash it", "hide it"], "customize = يخصّص."],
+[2, 2, "'compact' car means a car that is:", ["small", "very long", "expensive", "broken"], "compact = صغير الحجم."],
+[2, 2, "'legendary' means:", ["very famous", "unknown", "new", "cheap"], "legendary = أسطوري."],
+[1, 2, "___ is the book in my hand.", ["This", "Those", "These", "They"], "مفرد قريب."],
+[1, 2, "That football kit belongs to me. It's ___.", ["mine", "my", "me", "I"], "ضمير ملكية."]
+]});
+
+</script><script>
+window.EN=window.EN||[];EN.push({u:5,name:'Unit 5: Did You Hurt Yourself?',q:[
+[0,1,"I cut ___ with the knife.",["myself","me","mine","my"],"الفاعل والمفعول نفس الشخص."],
+[0,1,"He didn't turn off the power, ___ he got a shock.",["so","because","neither","but because"],"so تقدم النتيجة."],
+[0,1,"Accidents happen ___ people don't pay attention.",["because","so","neither","so that's"],"because تقدم السبب."],
+[0,2,"The children hurt ___.",["themselves","theirselves","themself","them"],"ضمير الانعكاس للجمع."],
+[0,2,"\"I'm a careful driver.\" \"___.\"",["So am I","So do I","Neither am I","So I do"],"نوافق الإثبات بـ So + نفس المساعد."],
+[0,2,"\"I didn't slip.\" \"___.\"",["Neither did I","So did I","Neither do I","So didn't I"],"النفي في الماضي: Neither did I."],
+[0,2,"\"I hurt myself all the time.\" \"___.\"",["So do I","So am I","Neither do I","So did I"],"مضارع بسيط مثبت: So do I."],
+[0,3,"\"I've never broken a leg.\" \"___.\"",["Neither have I","So have I","Neither did I","Neither am I"],"never نفي، والمساعد have."],
+[0,3,"\"I seldom cut myself.\" \"___.\"",["Neither do I","So am I","Neither have I","So did I"],"seldom تعطي معنى النفي."],
+[1,1,"You ___ stop at a red light. It's the law.",["must","should","may","would"],"must للقوانين."],
+[1,1,"She is a good player. She plays ___.",["well","good","goodly","best of"],"ظرف good هو well."],
+[1,2,"He drives too ___.",["fast","fastly","fastness","faster than"],"fast صفة وظرف."],
+[1,2,"Please drive ___.",["carefully","careful","carefuly","care"],"ظرف الحال بإضافة ly."],
+[1,2,"You look tired. You ___ rest before driving.",["should","must not","shouldn't","aren't"],"should للنصيحة."],
+[1,2,"The bank is ___ the post office and the restaurant.",["between","across","on","in"],"between بين شيئين."],
+[1,2,"I live ___ First Avenue.",["on","in","at the floor","between"],"on مع اسم الشارع."],
+[1,3,"Which sentence expresses prohibition?",["You must not park here.","You should park here.","You must park here.","You can park here."],"must not للمنع."],
+[2,1,"'injured' means:",["hurt","tired","lost","late"],"injured = مصاب."],
+[2,2,"A 'drowsy' driver is:",["sleepy","angry","careful","fast"],"drowsy = نعسان."],
+[2,2,"'fatigue' means:",["great tiredness","heavy rain","high speed","rude behavior"],"fatigue = إرهاق."],
+[2,2,"'tailgating' is:",["driving too close to the car ahead","parking on the sidewalk","opening the trunk","driving at night"],"tailgating = الالتصاق بالسيارة الأمامية."],
+[2,3,"An ostrich 'weaving through traffic' is:",["moving around cars by turning","stopping all cars","sleeping on the road","making cloth"],"weave through = يشق طريقه متعرجًا."],
+[3,1,"'stuck in' means:",["unable to move out","ready to leave","very lucky","well dressed"],"stuck in = عالق."],
+[3,2,"\"Is the store open now?\" \"___, but I'm not sure.\"",["I guess so","Look at it this way","My lucky day","Stuck in"],"I guess لعدم التأكد."],
+[3,3,"\"I failed the first test.\" \"___: now you know what to study.\"",["Look at it this way","I guess not","It's your lucky day of","Stuck in it"],"لتقديم زاوية أخرى للأمر."],
+[4,1,"How did Jasem hurt himself?",["He fell off his bike.","He crashed his car.","He fell from a plane.","He slipped on a floor."],"محادثة Samir و Jasem."],
+[4,2,"What made Jasem swerve?",["A squirrel","Oil on the road","An ostrich","A truck"],"ظهر السنجاب فجأة."],
+[4,2,"How was Aeschylus killed, according to the legend?",["An eagle dropped a tortoise on his head.","He was hit by a meteorite.","He drowned.","He fell from a plane."],"قسم النهايات الحزينة."],
+[4,3,"Why did the eagle drop the tortoise there?",["It thought his bald head was a rock.","It was angry at him.","It wanted to feed him.","It was hit by wind."],"أراد كسر الصدفة."],
+[4,3,"How did the German soldier survive?",["He landed back in his own seat.","His parachute opened.","He fell into water.","He held the wing."],"عاد المحرك للعمل."],
+[0,2,null,"Join using 'because': He fell. He was riding too fast.","He fell off because he was riding too fast."],
+[1,2,null,"Give two pieces of advice to a new driver using should and shouldn't.","You should wear a seat belt. You shouldn't use your phone."],
+[4,2,null,"Name three causes of car accidents mentioned in the text.","مثل: distracted drivers, driver fatigue, speeding, aggressive driving, bad weather."],
+[1, 2, "The pharmacy is ___ the bookstore.", ["next to", "next", "between", "across of"], "next to = بجانب."],
+[1, 2, "___ straight, then turn left.", ["Go", "Going", "Goes", "To go"], "الأمر بالفعل المجرد."],
+[1, 2, "He is a ___ worker; he works hard.", ["hard", "hardly", "harder than", "hardness"], "hard صفة وظرف."],
+[2, 2, "'to hurl' means:", ["to throw with great force", "to get better", "to have no hair", "to explode"], "hurl = يقذف."],
+[2, 2, "'to recover' means:", ["to get better", "to get worse", "to fall", "to race"], "recover = يتعافى."]
+]});
+
+</script><script>
+window.EN=window.EN||[];EN.push({u:6,name:'Unit 6: Take My Advice',q:[
+[0,1,"You ___ eat more vegetables.",["ought to","ought","had better to","might to"],"ought to + الفعل المجرد."],
+[0,1,"You'd better ___ the medicine.",["take","to take","taking","took"],"had better + المجرد."],
+[0,2,"The negative of \"You'd better go\" is:",["You'd better not go.","You'd not better go.","You hadn't better to go.","You'd better don't go."],"not بعد better."],
+[0,2,"Which advice is the strongest?",["You'd better see a doctor.","You should see a doctor.","You could see a doctor.","You might see a doctor."],"had better أقوى من should و ought to."],
+[0,2,"We can't meet today. Let's ___ the meeting until Sunday.",["put off","put away","put up with","put on"],"put off = يؤجل."],
+[0,2,"These shoes are old. I'll ___.",["throw them away","throw away them","them throw away","throw them off with"],"الضمير يأتي بين الفعل والأداة."],
+[0,2,"My neighbors are noisy, but I ___ them.",["put up with","put off","take up","give up with"],"put up with = يتحمل."],
+[0,3,"He ___ smoking for health reasons.",["gave up","gave in to","took up","turned down"],"give up = يقلع عن."],
+[0,3,"Which sentence is correct?",["I get along well with Fahd.","I get well along Fahd.","I get with Fahd along.","I get along Fahd with."],"get along with فعل من ثلاث كلمات."],
+[1,1,"___ water do you drink?",["How much","How many","How few","How long of"],"water غير معدود."],
+[1,1,"___ sisters do you have?",["How many","How much","How little","What much"],"جمع معدود."],
+[1,2,"I eat ___ carrots every week.",["a few","a little","much","a lot"],"a few مع المعدود الجمع."],
+[1,2,"Add ___ salt; too much is bad for you.",["a little","a few","many","a lot of"],"a little مع غير المعدود، والسياق يدل على القليل."],
+[1,2,"How do you feel ___ you exercise?",["when","what","which","who"],"when لربط الموقف."],
+[1,3,"Choose the correct sentence.",["I don't eat many vegetables.","I don't eat much vegetables.","I don't eat a little vegetables.","I don't eat many fruit juice."],"many مع الجمع المعدود."],
+[2,1,"'fitness' means being:",["healthy and strong","rich and famous","tall and thin","busy"],"fitness = اللياقة."],
+[2,1,"A 'counselor' is someone who:",["gives advice","sells food","drives taxis","repairs phones"],"counselor = مرشد."],
+[2,2,"'nutritious' food is:",["good for your health","very salty","cheap","frozen"],"nutritious = مغذٍّ."],
+[2,2,"'appetite' is the desire to:",["eat","sleep","travel","talk"],"appetite = الشهية."],
+[2,2,"'bland' food is:",["without much flavor","very spicy","very sweet","burnt"],"bland = قليل النكهة."],
+[2,3,"Doing something because friends push you to is caused by:",["peer pressure","self-worth","right of way","comfort food"],"peer pressure = ضغط الأقران."],
+[2,3,"'take up karate' means to:",["begin it","stop it","delay it","refuse it"],"take up = يبدأ هواية."],
+[2,1,"Mohammed is 'feeling down'. He feels:",["depressed","excited","proud","full"],"Real Talk: feeling down = مكتئب."],
+[2,2,"Someone who 'looks out for himself' only:",["thinks about himself","looks out the window","helps everyone","feels sick"],"look out for myself = يهتم بنفسه فقط."],
+[2,2,"\"___, I didn't enjoy the game.\"",["To be honest","Feeling down","Look out","Had better"],"To be honest لتأكيد الصراحة."],
+[2,2,"Which is a sign that junk food is out of control?",["Running to fast food whenever you feel down","Reading menus carefully","Eating chicken or fish","Making a list of healthy food"],"قسم Comfort eating."],
+[2,2,"True or False: If you can't stop junk food at once, there is no hope.",["False: you may cut down gradually","True","True, after one week","False: junk food is healthy"],"النص يقترح التقليل التدريجي."],
+[2,2,"What should you do if a friend insists on offering junk food?",["Turn it down","Put up with it","Eat a little every time","Join him for dinner"],"turn down = يرفض."],
+[2,3,"Why do some teenagers avoid food?",["To stay slim and look attractive","To save money","To sleep better","To drive safely"],"نص Anorexia."],
+[2,3,"Why do classmates call Hussain first?",["To learn Mohammed's mood","To ask for food","Because Mohammed has no phone","To invite him to race"],"هم متوترون من الاتصال بمحمد."],
+[0,2,null,"Give a friend who wants to get fit two pieces of advice (ought to / had better).","You ought to take up a sport. You'd better sleep well."],
+[1,2,null,"Write a question with How much and answer it.","How much fruit do you eat? I eat a lot of fruit."],
+[2,3,null,"What is Mohammed's problem, and what does Hussain advise?","His classmates call him all the time; he ought to talk to them and explain."],
+[0, 2, "I got the form and ___.", ["filled it out", "filled out it", "it filled out", "filled it off"], "الضمير بين الفعل والأداة."],
+[0, 2, "___ I take this medicine?", ["Should", "Ought", "Had better to", "Am"], "سؤال النصيحة."],
+[2, 2, "An 'addiction' is:", ["a habit you cannot easily stop", "a healthy meal", "a sport", "a warning sign on a road"], "addiction = إدمان."],
+[2, 2, "'overtaking' a car means:", ["passing it", "parking it", "washing it", "following it slowly"], "overtake = يتجاوز."],
+[2, 2, "'anorexia' is:", ["an eating disorder", "a sport", "a type of food", "a driving rule"], "anorexia = فقدان الشهية المرضي."]
+]});
+
+</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),app=document.getElementById('app'),L=['','سهل','متوسط','صعب'];
+let S={};try{S=JSON.parse(localStorage.getItem('eb1'))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem('eb1',JSON.stringify(S))}catch(e){}};
+function el(tag,text,cls,on,to=app){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;if(on)e.onclick=on;to.append(e);return e}
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+function home(){app.innerHTML='';const v=mcq().filter(([,n])=>n in S).map(([,n])=>S[n]),ok=v.filter(x=>x).length;
+el('p','أهلًا بك، ابدأ بفصل وحلّ على راحتك.');
+const c=el('div',`حللت ${v.length} من ${mcq().length} سؤالًا — صحيح ${ok}، خطأ ${v.length-ok}`,'card');
+const p=el('progress','','',null,c);p.max=mcq().length;p.value=v.length;
+menu();let sub;
+D.chapters.forEach((h,i)=>{if((h.s||'رياضيات 1-1')!==sub){sub=h.s||'رياضيات 1-1';el('h2',sub)}const n=mcq().filter(([q])=>q[0]==i).length;const b=el('button',i<100?`${i+1}. ${h.name}`:h.name,'card ch',()=>chapter(i));el('small',n?`${n} سؤالًا — الإنجاز ${Math.round(mcq().filter(([q,k])=>q[0]==i&&k in S).length/n*100)}%`:'الأسئلة في جزء قادم','',null,b)})}
+function chapter(i){app.innerHTML='';el('button','رجوع','',home);el('h2',D.chapters[i].name);
+const all=D.questions.map((q,n)=>[q,n]).filter(x=>x[0][0]==i&&x[0][4]);
+const s=el('select','');s.setAttribute('aria-label','مستوى الصعوبة');['كل المستويات','سهل','متوسط','صعب'].forEach((t,k)=>el('option',t,'',null,s).value=k);
+const start=l=>{const list=all.filter(([q])=>(l<0||q[1]==l)&&(+s.value==0||q[2]==s.value));list.length?quiz(i,mix(list),0,0):msg.textContent='لا توجد أسئلة بهذا الاختيار، غيّر المستوى أو الدرس.'};
+el('button','تدريب على كل الدروس','go ch card',()=>start(-1));const msg=el('p','');const some=l=>l.length?l:null;
+const rnd=(l,n)=>{const a=all.filter(([q])=>(l<0||q[1]==l)&&(+s.value==0||q[2]==s.value));a.length?exam(mix(a).slice(0,n),0):msg.textContent='لا توجد أسئلة بهذا المستوى.'};
+el('button','🎲 اختبار شامل للوحدة أو الفصل (20)','card ch',()=>rnd(-1,20));
+el('button','🔁 أعد أخطائي','card ch',()=>{const w=all.filter(x=>S[x[1]]===0);w.length?quiz(i,mix(w),0,0):msg.textContent='لا توجد أخطاء محفوظة هنا.'});
+D.chapters[i].lessons.forEach((t,l)=>{const q=all.filter(x=>x[0][1]==l),done=q.filter(x=>S[x[1]]!==undefined),right=done.filter(x=>S[x[1]]).length;
+const b=el('button',t,'card ch',()=>start(l));el('small',`الإنجاز: ${done.length} من ${q.length} (${q.length?Math.round(done.length/q.length*100):0}%)`,'',null,b);el('small',done.length?`إتقانك: ${Math.round(right/done.length*100)}%${right/done.length<.7?' — يحتاج تدريب':''}`:`${q.length} أسئلة`,'',null,b);el('button','🎲 اختبار عشوائي: '+t,'',()=>rnd(l,10))})}
+function quiz(i,list,k,score){app.innerHTML='';el('button','خروج','',()=>chapter(i));
+if(k==list.length){X.hist.push(`${new Date().toLocaleDateString('en-GB')} — ${D.chapters[i].name} (تدريب): ${score}/${list.length} (${Math.round(score/list.length*100)}%)`);X.hist=X.hist.slice(-50);keep();el('h2',`درجتك ${score} من ${list.length} (${Math.round(score/list.length*100)}%)`);el('button','أعد المحاولة','go',()=>quiz(i,mix(list),0,0));return}
+const [q,n]=list[k];if(k<list.length-1)el('button','تخطي والعودة لاحقًا','',()=>{list.push(list.splice(k,1)[0]);quiz(i,list,k,score)});el('p',`سؤال ${k+1} من ${list.length} — ${L[q[2]]}`);el('div',q[3],'card').dir='auto';
+let done=false;const bs=mix(q[4]).map(o=>{const b=el('button',o,'opt',()=>{if(done)return;done=true;const r=o===q[4][0];S[n]=r?1:0;save();
+bs.forEach(x=>{if(x.textContent===q[4][0])x.classList.add('ok')});if(!r)b.classList.add('no');
+el('div',(r?'✅ صحيح. ':'❌ خطأ. ')+q[5],'card');el('button','التالي','go',()=>quiz(i,list,k+1,score+(r?1:0)))});b.dir='auto';return b})}
+let X={ed:{},ch:[],hist:[],next:[]};try{Object.assign(X,JSON.parse(localStorage.getItem('eb2')))}catch(e){}
+const keep=()=>{try{localStorage.setItem('eb2',JSON.stringify(X))}catch(e){msg2('تعذر الحفظ في هذا المتصفح')}},msg2=t=>el('p',t,'card');
+[[0,0,3,'أعط تخمينًا عن مجموع ثلاثة أعداد صحيحة متتالية، ثم برره.','التخمين: المجموع يقبل القسمة على 3.\nn + (n+1) + (n+2) = 3n+3 = 3(n+1).'],
+[0,5,2,'أثبت: إذا كان 4x − 6 = 14 فإن x = 5 (برهان ذو عمودين).','1) 4x−6=14 (معطى)\n2) 4x=20 (الجمع للمساواة)\n3) x=5 (القسمة للمساواة)'],
+[0,6,2,'إذا كان AB ≅ CD فأثبت أن CD ≅ AB.','1) AB ≅ CD (معطى)\n2) AB = CD (تعريف التطابق)\n3) CD = AB (التماثل)\n4) CD ≅ AB (تعريف التطابق)'],
+[0,7,3,'أثبت أن الزاويتين المتقابلتين بالرأس ∠1 و ∠3 متطابقتان.','∠1 و ∠2 متكاملتان، و ∠2 و ∠3 متكاملتان، فمكملتا الزاوية نفسها متطابقتان: ∠1 ≅ ∠3.'],
+[1,4,2,'اكتب معادلة المستقيم المار بـ (1, 2) و (4, 11) مع الخطوات.','m = (11−2)/(4−1) = 3\ny − 2 = 3(x − 1)\ny = 3x − 1'],
+[1,5,3,'أوجد المسافة بين النقطة (4, 1) والمستقيم y = x + 1.','العمودي: y = −x + 5. التقاطع: x+1 = −x+5 فيكون (2, 3).\nالمسافة √(4+4) = 2√2.'],
+[2,1,2,'برهن أن الزاويتين الحادتين في المثلث القائم متتامتان.','m∠A+m∠B+m∠C=180 و m∠C=90، إذن m∠A+m∠B=90.'],
+[2,3,3,'M منتصف كل من AB و CD المتقاطعتين. أثبت △AMC ≅ △BMD.','AM≅BM و CM≅DM (تعريف المنتصف)\n∠AMC≅∠BMD (متقابلتان بالرأس)\nإذن التطابق بـ SAS.'],
+[3,3,3,'أثبت بطريقة غير مباشرة: لا يمكن أن يحوي المثلث زاويتين منفرجتين.','نفترض وجود منفرجتين، فيكون مجموعهما أكبر من 180°، وهذا يناقض أن مجموع الزوايا الثلاث 180°. فالافتراض خاطئ.'],
+[3,4,2,'هل تصلح الأطوال 7، 8، 16 لمثلث؟ برر.','لا، لأن 7 + 8 = 15 وهو ليس أكبر من 16.']
+].forEach((e,i)=>D.questions[5000+i]=[e[0],e[1],e[2],e[3],null,e[4]]);
+(window.EN||[]).forEach(u=>{const c=99+u.u;D.chapters[c]={s:'English',name:u.name,lessons:['Grammar','Vocabulary']};u.q.forEach((q,i)=>(q=[q[0]<2?0:1,...q.slice(1)],D.questions[10000*u.u+i]=q[2]===null?[c,q[0],q[1],q[3],null,q[4]]:[c,...q]))});
+X.ch.forEach(c=>c.i<D.chapters.length?D.chapters[c.i].lessons.push(c.l):D.chapters.push({s:c.s,name:c.n,lessons:[c.l]}));
+if(X.v!==5){const old=X.v||0;for(const k in X.ed){const q=X.ed[k];if(q&&q[0]>=100&&q[0]<106){const l=q[1];if(old===4)q[1]=l<2?0:l<5?1:l-3;else if(old===2)q[1]=l<2?0:1;else if(!old)q[1]=l<2?0:1}}X.v=5}
+for(const k in X.ed){if(X.ed[k])D.questions[k]=X.ed[k];else delete D.questions[k]}
+const every=()=>Object.entries(D.questions),mcq=()=>every().filter(([,q])=>q[4]).map(([n,q])=>[q,n]);
+let page=t=>{app.innerHTML='';el('button','الرئيسية','',home);el('h2',t)};
+function pick(label,items,to=app){const w=el('label',label,'card',null,to),s=el('select','','',null,w);items.forEach(([v,t])=>el('option',t,'',null,s).value=v);return s}
+function field(label,tag='input',to=app){const w=el('label',label,'card',null,to),f=el(tag,'','',null,w);f.dir='auto';f.style.cssText='width:100%;font:inherit';return f}
+function menu(){const g=el('div','');[['📝 اختبار تجريبي',setup],['🎲 اختبار عشوائي',()=>setup(true)],['✍️ الأسئلة المقالية',essays],['📊 إحصائياتي',stats],['⚙️ إدارة الأسئلة',admin]].forEach(([t,f])=>el('button',t,'card',()=>f(),g));
+const weak={};mcq().forEach(([q,n])=>{if(n in S){const w=weak[q[0]+'-'+q[1]]||=[0,0];w[0]+=S[n];w[1]++}});
+const bad=Object.entries(weak).filter(([,w])=>w[0]/w[1]<.7);if(bad.length){el('h2','تحتاج تدريب');bad.forEach(([k])=>{const [c,l]=k.split('-');el('button',D.chapters[c].name+' — '+D.chapters[c].lessons[l],'card ch',()=>quiz(+c,mix(mcq().filter(([q])=>q[0]==c&&q[1]==l)),0,0))})}
+if(X.hist.length){el('h2','آخر الاختبارات');X.hist.slice(-3).reverse().forEach(h=>el('div',h,'card'))}
+el('h2','الاختبارات القادمة');X.next.forEach((t,i)=>el('button',t+' ✕','card ch',()=>{X.next.splice(i,1);keep();home()}));
+const n=field('اسم الاختبار'),d=field('التاريخ');d.type='date';el('button','إضافة موعد','',()=>{if(n.value){X.next.push(n.value+' — '+d.value);keep();home()}})}
+function stats(){page('إحصائياتي');const line=(t,a)=>{const d=a.filter(([,n])=>n in S),ok=d.filter(([,n])=>S[n]).length,pc=(x,y)=>y?Math.round(x/y*100):0;el('div',`${t}: أجبت ${d.length} من ${a.length} (إنجاز ${pc(d.length,a.length)}%) — صحيح ${ok}، خطأ ${d.length-ok}، النسبة ${pc(ok,d.length)}%`,'card').dir='auto'};
+line('الكل',mcq());const w=mcq().filter(([,n])=>S[n]===0);if(w.length)el('button',`🔁 أعد كل أخطائي (${w.length})`,'go',()=>quiz(w[0][0][0],mix(w),0,0));
+D.chapters.forEach((h,i)=>{const a=mcq().filter(([q])=>q[0]==i);if(!a.length)return;el('h2',h.name);line('المجموع',a);h.lessons.forEach((t,l)=>{const b=a.filter(([q])=>q[1]==l);if(b.length)line(t,b)})});
+el('h2','سجل المحاولات');X.hist.slice().reverse().forEach(h=>el('div',h,'card').dir='auto')}
+function setup(rand){page(rand?'اختبار عشوائي':'اختبار تجريبي');const c=pick('الفصل',D.chapters.map((h,i)=>[i,h.name]).filter(Boolean));
+const k=pick('عدد الأسئلة',[5,10,20,30].map(v=>[v,v])),m=rand?null:pick('الوقت',[10,20,30,45].map(v=>[v,v+' دقيقة']));
+el('button','ابدأ','go',()=>{const l=mix(mcq().filter(([q])=>q[0]==c.value)).slice(0,+k.value);if(!l.length)return msg2('لا توجد أسئلة في هذا الفصل');exam(l,m?m.value*60:0)})}
+function exam(list,limit){const opts=list.map(([q])=>mix(q[4])),ans=[],start=Date.now();let i=0,clock,timer=setInterval(tick,1000);
+const used=()=>Math.round((Date.now()-start)/1000),fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+function tick(){if(!clock.isConnected)return clearInterval(timer);if(limit&&used()>=limit)return end();clock.textContent='⏱ '+fmt(limit?limit-used():used())}
+function frame(){app.innerHTML='';clock=el('p','');tick()}
+function show(){frame();el('p',`سؤال ${i+1} من ${list.length}`);el('div',list[i][0][3],'card').dir='auto';
+opts[i].forEach(o=>{const b=el('button',o,'opt'+(ans[i]===o?' go':''),()=>{ans[i]=o;show()});b.dir='auto'});
+if(i)el('button','السابق','',()=>{i--;show()});if(i<list.length-1)el('button','التالي','',()=>{i++;show()});el('button','مراجعة وتسليم','go',review)}
+function review(){frame();el('h2','مراجعة الإجابات');list.forEach((x,j)=>el('button',`${j+1}. ${ans[j]??'بدون إجابة'}`,'card ch',()=>{i=j;show()}));el('button','تسليم','go',end)}
+function end(){clearInterval(timer);const t=limit?Math.min(used(),limit):used(),by={};let ok=0,skip=0;
+list.forEach(([q,n],j)=>{const r=ans[j]===q[4][0];ok+=r;if(ans[j]===undefined)skip++;S[n]=r?1:0;const w=by[q[1]]||=[0,0];w[0]+=r;w[1]++});save();
+const pct=Math.round(ok/list.length*100),h=D.chapters[list[0][0][0]];X.hist.push(`${new Date().toLocaleDateString('en-GB')} — ${h.name}: ${ok}/${list.length} (${pct}%)`);X.hist=X.hist.slice(-50);
+page(`درجتك ${ok} من ${list.length} (${pct}%)`);keep();el('div',`صحيح ${ok}، خطأ ${list.length-ok-skip}، بدون إجابة ${skip}، الوقت ${fmt(t)}`,'card');
+Object.entries(by).forEach(([l,w])=>{const p=w[0]/w[1];el('div',`${h.lessons[l]}: ${p>=.85?'ممتاز':p>=.7?'جيد':'يحتاج تدريب'} (${w[0]}/${w[1]})`,'card')});
+list.forEach(([q],j)=>{if(ans[j]!==q[4][0])el('div',`${q[3]}\nإجابتك: ${ans[j]??'—'}\nالصحيحة: ${q[4][0]}\n${q[5]}`,'card no').style.whiteSpace='pre-line'})}
+show()}
+function essays(){page('الأسئلة المقالية');every().filter(([,q])=>!q[4]).forEach(([n,q])=>{const c=el('div','','card');el('small',D.chapters[q[0]].name+' — '+D.chapters[q[0]].lessons[q[1]],'',null,c);el('p',q[3],'',null,c).dir='auto';
+const a=field('حلك','textarea',c);a.rows=4;try{a.value=localStorage.getItem('eb-a'+n)||''}catch(e){}a.oninput=()=>{try{localStorage.setItem('eb-a'+n,a.value)}catch(e){}};
+const b=el('button','أنهيت، أظهر الحل','',()=>{if(!a.value.trim())return a.placeholder='اكتب محاولتك أولًا';b.disabled=true;el('p',q[5],'',null,c).style.whiteSpace='pre-line'},c)})}
+function put(id,q){D.questions[id]=q;X.ed[id]=q}
+function admin(id){page('إدارة الأسئلة');const q=id?D.questions[id]:null;
+const c=pick('الفصل',D.chapters.map((h,i)=>[i,h.name]).filter(Boolean)),l=pick('الدرس',[]),fill=()=>{l.innerHTML='';D.chapters[c.value].lessons.forEach((t,i)=>el('option',t,'',null,l).value=i)};
+const lv=pick('الصعوبة',[[1,'سهل'],[2,'متوسط'],[3,'صعب']]),ty=pick('النوع',[['m','اختيار من متعدد'],['e','مقالي']]);
+const tx=field('نص السؤال','textarea'),op=field('الخيارات: كل خيار في سطر، والأول هو الصحيح','textarea'),ex=field('الشرح أو الحل','textarea');op.rows=4;
+const list=el('div',''),show=()=>{list.innerHTML='';every().filter(([,x])=>x[0]==c.value&&x[1]==l.value).forEach(([n,x])=>{const d=el('div',x[3],'card',null,list);el('button','تعديل','',()=>admin(n),d);let sure=false;const b=el('button','حذف','',()=>{if(!sure){sure=true;b.textContent='اضغط للتأكيد';return}delete D.questions[n];X.ed[n]=null;keep();show()},d)})};
+if(q){c.value=q[0]}fill();if(q){l.value=q[1];lv.value=q[2];ty.value=q[4]?'m':'e';tx.value=q[3];op.value=(q[4]||[]).join('\n');ex.value=q[5]}
+c.onchange=()=>{fill();show()};l.onchange=show;
+el('button',q?'حفظ التعديل':'إضافة السؤال','go',()=>{const o=op.value.split('\n').map(s=>s.trim()).filter(Boolean);if(!tx.value.trim()||(ty.value=='m'&&new Set(o).size<2))return msg2('اكتب السؤال وخيارين مختلفين على الأقل');
+if(!q&&every().some(([,x])=>x[3]===tx.value.trim()))return msg2('السؤال موجود من قبل');
+put(id||Date.now(),[+c.value,+l.value,+lv.value,tx.value.trim(),ty.value=='m'?o:null,ex.value]);keep();admin()});
+app.append(list);show();
+el('h2','فصل أو درس أو مادة جديدة');const sj=field('المادة (لفصل جديد)'),cn=field('اسم فصل جديد (اتركه فارغًا لإضافة درس للفصل المختار أعلاه)'),ln=field('اسم الدرس');
+el('button','إضافة','',()=>{if(!ln.value)return msg2('اكتب اسم الدرس');const i=cn.value?Object.keys(D.chapters).filter(k=>k<100).length:+c.value,r={i,s:sj.value||'رياضيات 1-1',n:cn.value,l:ln.value};X.ch.push(r);cn.value?D.chapters[i]={s:r.s,name:r.n,lessons:[r.l]}:D.chapters[i].lessons.push(r.l);keep();admin()});
+el('h2','استيراد وتصدير');const io=field('JSON أو CSV. أعمدة CSV: الفصل، الدرس، الصعوبة، السؤال، الصحيح، خطأ1، خطأ2، خطأ3، الشرح','textarea');io.rows=5;
+const f=field('أو اختر ملفًا');f.type='file';f.accept='.json,.csv';f.onchange=async()=>io.value=await f.files[0].text();
+el('button','تصدير (انسخ من المربع)','',()=>{io.value=JSON.stringify(every().map(e=>e[1]))});
+el('button','استيراد','go',()=>{let rows;try{const t=io.value.replace(/^\uFEFF/,'').trim();rows=t[0]=='['?JSON.parse(t):csv(t).map(r=>[r[0]-1,r[1]-1,+r[2],r[3],r.slice(4,8).filter(Boolean),r[8]||''])}catch(e){return msg2('الملف غير صالح')}
+const have=new Set(every().map(e=>e[1][3]));let n=0;rows.forEach(r=>{if(Array.isArray(r)&&D.chapters[r[0]]?.lessons[r[1]]&&[1,2,3].includes(r[2])&&r[3]&&!have.has(r[3])&&(r[4]===null||r[4]?.length>1)){have.add(r[3]);put(Date.now()+n++,[r[0],r[1],r[2],String(r[3]),r[4]&&r[4].map(String),String(r[5]||'')])}});keep();msg2(`تم استيراد ${n} من ${rows.length}`)})}
+function csv(t){const rows=[[]];let c='',q=false;for(let i=0;i<t.length;i++){const h=t[i];if(q){if(h=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=h}else if(h=='"')q=true;else if(h==','){rows.at(-1).push(c);c=''}else if(h=='\n'){rows.at(-1).push(c.trim());c='';rows.push([])}else c+=h}rows.at(-1).push(c.trim());return rows.filter(r=>r.length>4&&!isNaN(r[0]))}
+document.getElementById('t').onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme=='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=d?'light':'dark'};
+home();
+</script><script>
+const IC={m:'M4 19 12 4l8 15ZM12 4v15',e:'M4 5h7a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4ZM20 5h-5a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h5Z',f:'M12 12h.1M3 12c4-12 14-12 18 0-4 12-14 12-18 0',c:'M9 3h6M10 3v6L5 20h14L14 9V3',b:'M12 21C3 16 4 5 20 3c0 14-5 17-8 18ZM6 20l8-10',a:'M4 6h16M4 12h10M4 18h13',t:'M3 5h18v11H3ZM8 21h8',g:'M4 20l4-1L19 8l-3-3L5 16Z'};
+const box=(to=app,cls='card')=>el('div','',cls,null,to),txt=(t,to,cls='')=>el('div',t,cls,null,to),btn=(t,f,to=app,cls='')=>el('button',t,cls,f,to);
+const icon=(k,to)=>to.insertAdjacentHTML('beforeend',`<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${IC[k]}"/></svg>`);
+const pc=(a,b)=>b?Math.round(a/b*100):0,sub=h=>h.s==='English'?'اللغة الإنجليزية':(!h.s||h.s==='رياضيات 1-1'?'الرياضيات':h.s);
+const chs=s=>Object.keys(D.chapters).map(Number).filter(i=>!s||sub(D.chapters[i])===s);
+const qs=(s,c,l,d)=>{const set=chs(s);return mcq().filter(([q])=>set.includes(q[0])&&(c===undefined||c===''||q[0]==c)&&(l===undefined||l===''||D.chapters[q[0]].lessons[q[1]]===l)&&(!+d||q[2]==d))};
+const stat=a=>{const d=a.filter(([,n])=>n in S);return{n:a.length,d:d.length,ok:d.filter(([,n])=>S[n]).length}};
+const progress=(a,to)=>{const x=stat(a),p=el('progress','','',null,to);p.max=x.n||1;p.value=x.d;txt(`الإنجاز ${pc(x.d,x.n)}%`,to).style.fontSize='.85rem'};
+X.flag||={};X.runs||=[];X.time||=0;
+let mode='';
+const nav=el('nav','','',null,document.body);document.body.prepend(nav);el('b','EXAM BANK','',null,nav);
+const tabs=[['الرئيسية',()=>home()],['المواد الدراسية',()=>subjects()],['بنك الأسئلة',()=>bank()],['الاختبارات',()=>tests()],['إحصائياتي',()=>stats()],['الإعدادات',()=>settings()]].map(([t,f])=>btn(t,f,nav));
+btn('🌓',()=>theme(document.documentElement.dataset.theme==='dark'?'light':'dark'),nav).setAttribute('aria-label','الوضع الليلي');
+function theme(v){X.theme=v;document.documentElement.dataset.theme=v;keep()}
+function open_(tab,m=''){app.innerHTML='';mode=m;tabs.forEach((b,i)=>b.className=i===tab?'on':'');app.style.animation='none';app.offsetWidth;app.style.animation='';scrollTo(0,0)}
+page=function(t){open_(-1);el('h2',t)};
+setInterval(()=>{if(mode&&!document.hidden){X.time+=10;keep()}},10000);
+function subjectCards(){const g=box(app,'grid');[['الرياضيات','m'],['اللغة الإنجليزية','e'],['الأحياء','b'],['الكفايات اللغوية','a']].concat([...new Set(chs().map(i=>sub(D.chapters[i])))].filter(s=>!['الرياضيات','اللغة الإنجليزية'].includes(s)).map(s=>[s,'a'])).forEach(([s,k])=>{const c=box(g),a=qs(s),n=chs(s).length;icon(k,c);el('h2',s,'',null,c);if(!n){c.className+=' soon';txt('قريبًا',c);return}txt(`${n} ${s==='اللغة الإنجليزية'?'وحدات':'فصول'} · ${a.length} سؤالًا`,c);progress(a,c);btn('استكشف المادة',()=>subject(s),c,'go')})}
+home=function(){open_(0);const h=box(app,'card hero'),t=box(h,'');el('h2','أهلًا بك في Exam Bank','',null,t);el('p','Your Personal Study Platform — كل سؤال تحله اليوم يقرّبك من هدفك.','',null,t);btn('ابدأ المذاكرة',()=>subjects(),t,'go');
+h.insertAdjacentHTML('beforeend','<svg viewBox="0 0 120 90" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"><path d="M10 25 60 8l50 17-50 17ZM30 33v22q30 18 60 0V33M110 25v30"/><path d="M15 80h90" opacity=".5"/></svg>');
+if(X.notify)X.next.forEach(v=>{const d=(new Date(v.split(' — ')[1])-Date.now())/864e5;if(d>-1&&d<7)txt('🔔 اختبار قريب: '+v,app,'card')});
+const all=stat(mcq()),g=box(app,'grid stats');[['إجمالي الأسئلة',all.n],['أسئلة أجبتها',all.d],['الإجابات الصحيحة',pc(all.ok,all.d)+'%'],['اختبارات مكتملة',X.hist.length]].forEach(([a,b])=>{const c=box(g);txt(b,c,'big');txt(a,c)});
+el('h2','المواد الدراسية');subjectCards();
+el('h2','متابعة الدراسة');const c=box(),L=X.last,hh=L&&D.chapters[L.c];if(hh){txt(`آخر مادة: ${sub(hh)}`,c);txt(`آخر وحدة: ${hh.name}`,c);txt(`آخر اختبار: ${X.hist.at(-1)||'لم تكمل اختبارًا بعد'}`,c);btn('متابعة من حيث توقفت',()=>chapter(L.c),c,'go')}else txt('لم تبدأ بعد. اختر مادة وابدأ أول تدريب.',c);
+el('h2','الاختبارات');const e=box();if(!X.next.length)txt('لا توجد اختبارات قادمة. أضف موعدًا من صفحة الاختبارات.',e);X.next.forEach(v=>txt('📅 '+v,e));btn('الذهاب للاختبارات',()=>tests(),e,'go')};
+function subjects(){open_(1);el('h2','المواد الدراسية');subjectCards()}
+function subject(s){open_(1);const a=qs(s),h=box(app,'card hero'),t=box(h,'');el('h2',s,'',null,t);el('p',s==='اللغة الإنجليزية'?'MegaGoal 1 — الوحدات الست الأولى':'تدرّب فصلًا فصلًا وتابع إتقانك','',null,t);txt(`${a.length} سؤالًا · ${chs(s).length} فصول/وحدات · إنجاز ${pc(stat(a).d,a.length)}%`,t);
+const g=box(app,'grid');chs(s).forEach((i,k)=>{const c=box(g);txt(k+1,c,'big');el('h2',D.chapters[i].name,'',null,c);const a=qs(s,i);txt(a.length+' سؤالًا',c);progress(a,c);btn('افتح',()=>chapter(i),c,'go')})}
+chapter=function(i){open_(1);const h=D.chapters[i],s=sub(h),all=qs(s,i);btn('← '+s,()=>subject(s));el('h2',h.name);
+btn('اختبار شامل للوحدة',()=>setup(s,i,''),app,'go');btn('تدريب على الكل',()=>start(i,all));btn('أعد أخطائي',()=>start(i,all.filter(x=>S[x[1]]===0),'لا توجد أخطاء هنا.'));
+const g=box(app,'grid');h.lessons.forEach((t,l)=>{const c=box(g),a=all.filter(x=>x[0][1]==l);icon(['g','a','e','c','b'][l%5],c);el('h2',t,'',null,c).dir='auto';const x=stat(a);txt(`${a.length} سؤالًا`+(x.d?` · إتقان ${pc(x.ok,x.d)}%`:''),c);progress(a,c);btn('ابدأ التدريب',()=>start(i,a),c,'go').disabled=!a.length;btn('اختبار القسم',()=>setup(s,i,t),c).disabled=!a.length})};
+function start(i,list,empty='لا توجد أسئلة بهذا الاختيار.'){if(!list.length)return msg2(empty);quiz(i,mix(list),0,0)}
+quiz=function(i,list,k,score){open_(2,'q');btn('خروج',()=>chapter(i));
+if(k===list.length){X.hist.push(`${new Date().toLocaleDateString('en-GB')} — ${D.chapters[i].name} (تدريب): ${score}/${list.length}`);X.runs.push({d:Date.now(),p:pc(score,list.length)});keep();mode='';ring(pc(score,list.length));txt(`أجبت ${score} من ${list.length} إجابة صحيحة`,app,'card');btn('إعادة',()=>quiz(i,mix(list),0,0),app,'go');btn('الرئيسية',()=>home());return}
+const [q,n]=list[k],h=D.chapters[q[0]];X.last={c:q[0]};keep();
+txt(`${sub(h)} · ${h.name} · ${h.lessons[q[1]]}`,app);txt(`سؤال ${k+1} من ${list.length}`,app);const p=el('progress','');p.max=list.length;p.value=k;
+txt(q[3],app,'card').dir='auto';let pick_,done=false;const os=mix(q[4]).map(o=>{const b=btn(o,()=>{if(done)return;pick_=o;os.forEach(x=>x.classList.toggle('sel',x===b));ok.disabled=false},app,'opt');b.dir='auto';return b});
+const ok=btn('تأكيد الإجابة',()=>{done=true;ok.remove();skip.remove();const r=pick_===q[4][0];S[n]=r?1:0;save();os.forEach(x=>{x.classList.remove('sel');if(x.textContent===q[4][0])x.classList.add('ok');else if(x.textContent===pick_)x.classList.add('no')});
+txt((r?'✅ صحيح. ':`❌ خطأ. الصحيح: ${q[4][0]}\n`)+q[5],app,'card').style.whiteSpace='pre-line';btn('السؤال التالي',()=>quiz(i,list,k+1,score+(r?1:0)),app,'go')},app,'go');ok.disabled=true;
+const skip=btn('تخطي والعودة لاحقًا',()=>{list.push(list.splice(k,1)[0]);quiz(i,list,k,score)});if(k===list.length-1)skip.disabled=true;
+const f=btn(X.flag[n]?'★ معلّم للمراجعة':'☆ علّم للمراجعة',()=>{X.flag[n]?delete X.flag[n]:X.flag[n]=1;keep();f.textContent=X.flag[n]?'★ معلّم للمراجعة':'☆ علّم للمراجعة'})};
+function ring(p){const r=box(app,'ring');r.style.setProperty('--p',p);el('b',p+'%','',null,r);if(p>=80)txt('🎉 إنجاز رائع!',app,'card')}
+function filters(to,s0,c0,l0){const s=pick('المادة',[...new Set(chs().map(i=>sub(D.chapters[i])))].map(v=>[v,v]),to),c=pick('الفصل أو الوحدة',[],to),l=pick('القسم أو الدرس',[],to),d=pick('الصعوبة',[[0,'الكل'],[1,'سهل'],[2,'متوسط'],[3,'صعب']],to);
+const opts=(e,a)=>{e.innerHTML='';a.forEach(([v,t])=>el('option',t,'',null,e).value=v)},fl=()=>opts(l,[['','الكل'],...[...new Set((c.value?[+c.value]:chs(s.value)).flatMap(i=>D.chapters[i].lessons))].map(v=>[v,v])]),fc=()=>{opts(c,[['','الكل (شامل)'],...chs(s.value).map(i=>[i,D.chapters[i].name])]);fl()};
+if(s0)s.value=s0;fc();if(c0!==undefined)c.value=c0;fl();if(l0)l.value=l0;s.onchange=fc;c.onchange=fl;return()=>qs(s.value,c.value,l.value,d.value)}
+function bank(){open_(2);el('h2','بنك الأسئلة');const f=box(),get=filters(f),w=pick('اعرض',[['a','كل الأسئلة'],['f','المعلّمة للمراجعة'],['w','أخطائي'],['u','التي لم أحلها']],f);
+btn('ابدأ التدريب',()=>{const a=get().filter(([,n])=>w.value==='a'||(w.value==='f'?X.flag[n]:w.value==='w'?S[n]===0:!(n in S)));start(a[0]?.[0][0],a)},f,'go');btn('الأسئلة المقالية',()=>essays());btn('إدارة الأسئلة والاستيراد',()=>admin())}
+function tests(){open_(3);el('h2','الاختبارات');const g=box(app,'grid');[['اختبار حسب المادة أو شامل','عشوائي من كل الوحدات',()=>setup()],['اختبار رياضيات عشوائي','10 أسئلة دون وقت',()=>run(mix(qs('الرياضيات')).slice(0,10),0)],['اختبار إنجليزي عشوائي','10 أسئلة دون وقت',()=>run(mix(qs('اللغة الإنجليزية')).slice(0,10),0)],['اختبار مخصص','حسب الوحدة أو القسم والصعوبة والمدة',()=>setup()]].forEach(([t,d,f])=>{const c=box(g);el('h2',t,'',null,c);txt(d,c);btn('ابدأ',f,c,'go')});
+el('h2','الاختبارات القادمة');const c=box();if(!X.next.length)txt('لا توجد مواعيد بعد.',c);X.next.forEach((t,i)=>{txt(t,c);btn('استعد له',()=>setup(),c,'go');btn('حذف',()=>{X.next.splice(i,1);keep();tests()},c)});
+const n=field('اسم الاختبار','input',c),d=field('التاريخ','input',c);d.type='date';btn('إضافة موعد',()=>{if(n.value&&d.value){X.next.push(n.value+' — '+d.value);keep();tests()}else msg2('اكتب الاسم والتاريخ')},c)}
+setup=function(s,c,l){if(typeof s!=='string')s=undefined;open_(3);el('h2','إعدادات الاختبار');const f=box(),get=filters(f,s,c,l),k=pick('عدد الأسئلة',[10,5,20,30,50].map(v=>[v,v]),f),m=pick('المدة',[0,10,20,30,45,60].map(v=>[v,v?v+' دقيقة':'بدون وقت']),f);
+btn('ابدأ الاختبار',()=>{const a=mix(get()).slice(0,+k.value);a.length?run(a,m.value*60):msg2('لا توجد أسئلة بهذا الاختيار')},f,'go')};
+exam=(list,limit)=>run(list,limit);
+function run(list,limit){const opts=list.map(([q])=>mix(q[4])),ans=[],t0=Date.now(),used=()=>Math.round((Date.now()-t0)/1000),fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');let i=0,clock,sure=false;
+const timer=setInterval(tick,1000);function tick(){if(!clock.isConnected)return clearInterval(timer);if(limit&&used()>=limit)return end();clock.textContent='⏱ '+fmt(limit?limit-used():used())}
+function show(){open_(3,'x');clock=txt('',app,'big');tick();const nums=box(app,'nums');list.forEach(([,n],j)=>btn(j+1,()=>{i=j;show()},nums,(ans[j]!==undefined?'ans ':'')+(X.flag[n]?'flag ':'')+(j===i?'cur':'')));
+const [q,n]=list[i];txt(q[3],app,'card').dir='auto';opts[i].forEach(o=>{btn(o,()=>{ans[i]=o;sure=false;show()},app,'opt'+(ans[i]===o?' sel':'')).dir='auto'});
+btn('السابق',()=>{i--;show()}).disabled=!i;btn('التالي',()=>{i++;show()}).disabled=i===list.length-1;btn(X.flag[n]?'★ إلغاء العلامة':'☆ للمراجعة',()=>{X.flag[n]?delete X.flag[n]:X.flag[n]=1;keep();show()});
+const left=list.length-ans.filter(v=>v!==undefined).length;btn(sure?`بقي ${left} دون إجابة، اضغط للتأكيد`:'تسليم الاختبار',()=>{if(left&&!sure){sure=true;show()}else end()},app,'go')}
+function end(){clearInterval(timer);const t=limit?Math.min(used(),limit):used(),by={};let ok=0,skip=0;list.forEach(([q,n],j)=>{const r=ans[j]===q[4][0];ok+=r;if(ans[j]===undefined)skip++;S[n]=r?1:0;const k=D.chapters[q[0]].name+' — '+D.chapters[q[0]].lessons[q[1]],w=by[k]||=[0,0];w[0]+=r;w[1]++});save();
+const p=pc(ok,list.length);X.hist.push(`${new Date().toLocaleDateString('en-GB')} — اختبار: ${ok}/${list.length} (${p}%)`);X.runs.push({d:Date.now(),p});X.last={c:list[0][0][0]};keep();open_(3);el('h2','النتيجة');ring(p);
+const g=box(app,'grid stats');[['صحيحة',ok],['خاطئة',list.length-ok-skip],['دون إجابة',skip],['الوقت',fmt(t)]].forEach(([a,b])=>{const c=box(g);txt(b,c,'big');txt(a,c)});
+el('h2','الأداء حسب القسم');const b=box();Object.entries(by).forEach(([k,[a,n]])=>{txt(`${k}: ${a}/${n}`,b).dir='auto';const x=el('progress','','',null,b);x.max=n;x.value=a});
+btn('إعادة الاختبار',()=>run(mix(list),limit),app,'go');btn('العودة للرئيسية',()=>home());el('h2','مراجعة الأسئلة');
+list.forEach(([q],j)=>{const r=ans[j]===q[4][0],c=box(app,'card '+(r?'ok':'no'));txt(`${j+1}. ${q[3]}`,c).dir='auto';txt('إجابتك: '+(ans[j]??'—'),c).dir='auto';txt('الصحيحة: '+q[4][0],c).dir='auto';txt(q[5],c)})}
+show()}
+function chart(v,to){if(!v.length)return txt('لا توجد بيانات بعد. أكمل اختبارًا ليظهر الرسم.',to);const g=box(to,'bar');v.forEach(([l,p])=>{const d=box(g,'');d.style.height=p+'%';d.title=l;el('span',p+'%','',null,d)});txt(`من ${v[0][0]} إلى ${v.at(-1)[0]}`,to)}
+stats=function(){open_(4);el('h2','إحصائياتي');const a=stat(mcq()),avg=r=>Math.round(r.reduce((s,x)=>s+x.p,0)/r.length),g=box(app,'grid stats');[['وقت المذاكرة (دقيقة)',Math.round(X.time/60)],['أسئلة محلولة',a.d],['متوسط الدرجات',X.runs.length?avg(X.runs)+'%':'—']].forEach(([t,v])=>{const c=box(g);txt(v,c,'big');txt(t,c)});
+const r=['الرياضيات','اللغة الإنجليزية'].map(s=>[s,stat(qs(s))]).filter(x=>x[1].d).sort((x,y)=>y[1].ok/y[1].d-x[1].ok/x[1].d),c=box();txt('أفضل مادة: '+(r.length>1?r[0][0]:'تحتاج إجابات في مادتين'),c);txt('أضعف مادة: '+(r.length>1?r.at(-1)[0]:'—'),c);
+const group=f=>Object.entries(X.runs.reduce((m,x)=>((m[f(new Date(x.d))]||=[]).push(x),m),{})).slice(-10).map(([k,v])=>[k,avg(v)]);
+el('h2','التطور اليومي');chart(group(d=>d.toLocaleDateString('en-GB')),box());el('h2','التطور الأسبوعي');chart(group(d=>{const s=new Date(d);s.setDate(s.getDate()-s.getDay());return s.toLocaleDateString('en-GB')}),box());
+el('h2','تحتاج مراجعة');const w=box();let any=0;chs().forEach(i=>D.chapters[i].lessons.forEach((t,l)=>{const a=mcq().filter(([q])=>q[0]==i&&q[1]==l),x=stat(a);if(x.d&&x.ok/x.d<.7){any=1;btn(`${D.chapters[i].name} — ${t}`,()=>start(i,a),w)}}));if(!any)txt('لا توجد دروس ضعيفة حاليًا.',w);
+el('h2','الإنجاز لكل وحدة وقسم');chs().forEach(i=>{const d=el('details','','card'),x=stat(mcq().filter(([q])=>q[0]==i));el('summary',`${D.chapters[i].name}: ${pc(x.d,x.n)}%`,'',null,d);D.chapters[i].lessons.forEach((t,l)=>{const y=stat(mcq().filter(([q])=>q[0]==i&&q[1]==l));txt(`${t}: ${y.d}/${y.n} · صحيح ${y.ok} · خطأ ${y.d-y.ok}`,d).dir='auto'})});
+el('h2','سجل الاختبارات');const h=box();if(!X.hist.length)txt('لا يوجد سجل بعد.',h);X.hist.slice().reverse().forEach(v=>txt(v,h))};
+function settings(){open_(5);el('h2','الإعدادات');let c=box();el('h2','المظهر','',null,c);btn('نهاري',()=>theme('light'),c);btn('ليلي',()=>theme('dark'),c);
+c=box();el('h2','التنبيهات','',null,c);const b=btn('',()=>{X.notify=!X.notify;keep();settings()},c);b.textContent=X.notify?'تذكير الاختبارات داخل الموقع: مفعّل':'تذكير الاختبارات داخل الموقع: متوقف';
+c=box();el('h2','اللغة والحساب','',null,c);txt('الواجهة بالعربية حاليًا، واللغات الأخرى قريبًا. لا يوجد نظام حسابات؛ بياناتك محفوظة في هذا المتصفح فقط.',c);
+c=box();el('h2','إعادة تعيين التقدم','',null,c);let sure=false;const r=btn('امسح إحصائياتي',()=>{if(!sure){sure=true;r.textContent='متأكد؟ اضغط مرة ثانية (لا يمكن التراجع)';return}S={};Object.assign(X,{hist:[],runs:[],time:0,flag:{},last:null});save();keep();home()},c,'no')}
+theme(X.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));home();
+function lineChart(to){const days=[...Array(7)].map((_,k)=>{const d=new Date();d.setDate(d.getDate()-6+k);const r=X.runs.filter(x=>new Date(x.d).toDateString()===d.toDateString());return r.length?Math.round(r.reduce((s,x)=>s+x.p,0)/r.length):null});
+const pts=days.map((p,k)=>p===null?null:[20+k*60,110-p]).filter(Boolean);if(!pts.length)return txt('أكمل تدريبًا أو اختبارًا ليظهر تقدمك هنا.',to);
+to.insertAdjacentHTML('beforeend',`<svg viewBox="0 0 400 120" dir="ltr" style="width:100%" role="img" aria-label="متوسط درجاتك في آخر سبعة أيام"><polyline fill="none" stroke="var(--acc)" stroke-width="3" points="${pts.join(' ')}"/>${pts.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="var(--acc)"/><text x="${x}" y="${y-9}" font-size="11" text-anchor="middle" fill="currentColor">${110-y}%</text>`).join('')}</svg>`)}
+home=function(){open_(0);
+const h=box(app,'hero2'),t=box(h,'');el('h2','أهلًا بك في','',null,t);el('p','EXAM BANK','brand',null,t).dir='ltr';el('p','منصتك الذكية للمذاكرة والاختبارات','',null,t);btn('ابدأ الآن',()=>subjects(),t,'go');
+h.insertAdjacentHTML('beforeend','<svg viewBox="0 0 220 180" aria-hidden="true"><ellipse cx="110" cy="100" rx="105" ry="72" fill="#2563eb" opacity=".12"/><rect x="45" y="122" width="135" height="30" rx="6" fill="#1e40af"/><rect x="58" y="128" width="122" height="18" fill="#f8fafc"/><rect x="55" y="90" width="120" height="30" rx="6" fill="#2563eb"/><rect x="68" y="96" width="107" height="18" fill="#fef3c7"/><path d="M80 55v28q30 14 62 0V55" fill="#0b1f4d"/><path d="M45 48 111 22l66 26-66 26Z" fill="#132f6b"/><path d="M111 48 58 58v34" fill="none" stroke="#f59e0b" stroke-width="3"/><circle cx="58" cy="95" r="5" fill="#f59e0b"/></svg>');
+if(X.notify)X.next.forEach(v=>{const d=(new Date(v.split(' — ')[1])-Date.now())/864e5;if(d>-1&&d<7)txt('🔔 اختبار قريب: '+v,app,'card')});
+const all=stat(mcq()),band=box(app,'band');[[all.n,'إجمالي الأسئلة'],[all.d,'تمت الإجابة'],[all.d?pc(all.ok,all.d)+'%':'—','نسبة النجاح'],[X.hist.length,'الاختبارات']].forEach(([v,l])=>{const c=box(band,'');txt(v,c,'big');txt(l,c)});
+el('h2','المواد الدراسية');const g=box(app,'subs');[['الرياضيات','√x','#2563eb'],['اللغة الإنجليزية','Aa','#16a34a'],['الأحياء','🌿','#86b89a'],['الكفايات اللغوية','ض','#8b5cf6']].forEach(([s,ic,col])=>{const n=chs(s).length,a=qs(s),c=btn('',()=>n?subject(s):msg2(s+': قريبًا'),g,'card');const i=el('span',ic,'ico',null,c);i.style.background=col;el('b',s,'',null,c);if(!n)return el('small','قريبًا','',null,c);el('small',`${n} ${s==='اللغة الإنجليزية'?'وحدات':'فصول'}`,'',null,c);el('small',`${a.length} سؤالًا`,'',null,c);const x=stat(a);el('small',pc(x.d,x.n)+'%','',null,c);const p=el('progress','','',null,c);p.max=x.n||1;p.value=x.d});
+const two=box(app,'grid'),w=box(two);el('h2','تقدمك هذا الأسبوع','',null,w);lineChart(w);const r=box(two);el('h2','آخر الاختبارات','',null,r);if(!X.hist.length)txt('لا توجد اختبارات بعد.',r);
+X.hist.slice(-3).reverse().forEach(v=>{const row=box(r,'row'),m=v.match(/(\d+)\/(\d+)/);el('span',v.replace(/:\s*\d+\/\d+.*$/,''),'',null,row);el('b',m?pc(+m[1],+m[2])+'%':'','',null,row)});btn('كل الاختبارات',()=>tests(),r);
+const c=box();el('h2','متابعة الدراسة','',null,c);const L=X.last,hh=L&&D.chapters[L.c];if(hh){txt(`${sub(hh)} — ${hh.name}`,c);btn('متابعة من حيث توقفت',()=>chapter(L.c),c,'go')}else txt('لم تبدأ بعد.',c);X.next.forEach(v=>txt('📅 '+v,c))};
+subjectCards=function(){const g=box(app,'grid');[...new Set(['الرياضيات','اللغة الإنجليزية','الأحياء','الكفايات اللغوية',...chs().map(i=>sub(D.chapters[i]))])].forEach(s=>{const c=box(g),a=qs(s),n=chs(s).length;el('h2',s,'',null,c);if(!n){c.className+=' soon';return txt('قريبًا',c)}txt(`${n} ${s==='اللغة الإنجليزية'?'وحدات':'فصول'} · ${a.length} سؤالًا`,c);progress(a,c);btn('استكشف المادة',()=>subject(s),c,'go')})};
+tabs[1].textContent='المواد';tabs[5].textContent='👤';tabs[5].setAttribute('aria-label','الإعدادات');nav.firstChild.textContent='☰ EXAM BANK';
+home();
+
+</script></body></html>
