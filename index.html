@@ -707,7 +707,14 @@ el('h2','متابعة الدراسة');const c=box(),L=X.last,hh=L&&D.chapters[L
 el('h2','الاختبارات');const e=box();if(!X.next.length)txt('لا توجد اختبارات قادمة. أضف موعدًا من صفحة الاختبارات.',e);X.next.forEach(v=>txt('📅 '+v,e));btn('الذهاب للاختبارات',()=>tests(),e,'go')};
 function subjects(){open_(1);el('h2','المواد الدراسية');subjectCards()}
 function subject(s){open_(1);const a=qs(s),h=box(app,'card hero'),t=box(h,'');el('h2',s,'',null,t);el('p',s==='اللغة الإنجليزية'?'MegaGoal 1 — الوحدات الست الأولى':'تدرّب فصلًا فصلًا وتابع إتقانك','',null,t);txt(`${a.length} سؤالًا · ${chs(s).length} فصول/وحدات · إنجاز ${pc(stat(a).d,a.length)}%`,t);
-const g=box(app,'grid');chs(s).forEach((i,k)=>{const c=box(g);txt(k+1,c,'big');el('h2',D.chapters[i].name,'',null,c);const a=qs(s,i);txt(a.length+' سؤالًا',c);progress(a,c);btn('افتح',()=>chapter(i),c,'go')})}
+const g=box(app,'grid');chs(s).forEach((i,k)=>{const c=box(g);txt(k+1,c,'big');el('h2',D.chapters[i].name,'',null,c);const a=qs(s,i);txt(a.length+' سؤالًا',c);progress(a,c);btn('افتح',()=>chapter(i),c,'go')});
+{el('h2','الاختبارات النهائية');const x=box(app,'grid'),card=(t,d,f,m)=>{const c=box(x);el('h2',t,'',null,c);txt(d,c);btn('ابدأ الاختبار',()=>run(f(),m*60),c,'go')};
+if(s==='اللغة الإنجليزية'){const G=()=>mix(qs(s,'','Grammar')),V=()=>mix(qs(s,'','Vocabulary'));
+card('النهائي الشامل','20 قرامر + 20 فوكاب من كل الوحدات · 45 دقيقة',()=>mix([...G().slice(0,20),...V().slice(0,20)]),45);
+card('نهائي Grammar','30 سؤالًا · 35 دقيقة',()=>G().slice(0,30),35);
+card('نهائي Vocabulary','30 سؤالًا · 30 دقيقة',()=>V().slice(0,30),30)}
+else card('النهائي الشامل','40 سؤالًا من كل الفصول · 60 دقيقة',()=>mix(qs(s)).slice(0,40),60)}
+if(s==='اللغة الإنجليزية'){el('h2','بنوك أسئلة أخرى');const x=box(app,'grid');['https://testmoz.com/q/1448-Term-1-Unit-1-REVISION','https://testmoz.com/q/1448-Term1-Unit2-REVISION','https://testmoz.com/q/1448-Term1-Unit3-REVISION','https://testmoz.com/q/1448-Term1-Unit4-REVISION','https://testmoz.com/q/1448-Term1-Unit5-REVISION','https://testmoz.com/q/1448-Term1-Unit6-REVISION'].forEach((u,k)=>{const c=box(x);el('h2','Unit '+(k+1)+' Revision','',null,c);txt('موقع Testmoz',c);btn('افتح الاختبار',()=>window.open(u,'_blank','noopener'),c,'go')})}}
 chapter=function(i){open_(1);const h=D.chapters[i],s=sub(h),all=qs(s,i);btn('← '+s,()=>subject(s));el('h2',h.name);
 btn('اختبار شامل للوحدة',()=>setup(s,i,''),app,'go');btn('تدريب على الكل',()=>start(i,all));btn('أعد أخطائي',()=>start(i,all.filter(x=>S[x[1]]===0),'لا توجد أخطاء هنا.'));
 const g=box(app,'grid');h.lessons.forEach((t,l)=>{const c=box(g),a=all.filter(x=>x[0][1]==l);icon(['g','a','e','c','b'][l%5],c);el('h2',t,'',null,c).dir='auto';const x=stat(a);txt(`${a.length} سؤالًا`+(x.d?` · إتقان ${pc(x.ok,x.d)}%`:''),c);progress(a,c);btn('ابدأ التدريب',()=>start(i,a),c,'go').disabled=!a.length;btn('اختبار القسم',()=>setup(s,i,t),c).disabled=!a.length})};
